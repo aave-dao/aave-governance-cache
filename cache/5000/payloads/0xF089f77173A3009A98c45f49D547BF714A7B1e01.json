@@ -406,5 +406,30 @@
     "id": 15,
     "chainId": 5000,
     "payloadsController": "0xF089f77173A3009A98c45f49D547BF714A7B1e01"
+  },
+  "16": {
+    "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+    "maximumAccessLevelRequired": 1,
+    "state": 1,
+    "createdAt": 1796036078,
+    "queuedAt": 0,
+    "executedAt": 0,
+    "cancelledAt": 0,
+    "expirationTime": 1799060078,
+    "delay": 86400,
+    "gracePeriod": 604800,
+    "actions": [
+      {
+        "target": "0xdae8EcEA26a786672052f5A0A58F205555ad4e2c",
+        "withDelegateCall": true,
+        "accessLevel": 1,
+        "value": "0",
+        "signature": "execute()",
+        "callData": "0x"
+      }
+    ],
+    "id": 16,
+    "chainId": 5000,
+    "payloadsController": "0xF089f77173A3009A98c45f49D547BF714A7B1e01"
   }
 }
