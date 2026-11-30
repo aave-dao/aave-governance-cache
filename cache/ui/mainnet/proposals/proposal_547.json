@@ -1,0 +1,445 @@
+{
+  "payloads": [
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796034395,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799058395,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xDA7B61875ca8F1579FDD130F76f06095ec5cC4F8",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 504,
+      "chainId": 1,
+      "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796034407,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799058407,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xF088eb103A043Ad1E794bE69D5a03D51AF3Ae873",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 505,
+      "chainId": 1,
+      "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796035679,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799059679,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x0949579df18B6b8621976F09a8d1FF7083a3F50F",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 135,
+      "chainId": 43114,
+      "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796035682,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799059682,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xE1f97F6ec3A6d131B525D0569f5d7F930197afdC",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 136,
+      "chainId": 43114,
+      "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796035683,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799059683,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xdae8EcEA26a786672052f5A0A58F205555ad4e2c",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 137,
+      "chainId": 43114,
+      "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796035929,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799059929,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x5A7C50Ba0dAf7FAc7040FaF524c8EBfc15c0D35F",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 145,
+      "chainId": 42161,
+      "payloadsController": "0x89644CA1bB8064760312AE4F03ea41b05dA3637C"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796035986,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799059986,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x49480a10F60ECb059E9761dD6b66214ea0328308",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 127,
+      "chainId": 8453,
+      "payloadsController": "0x2DC219E716793fb4b21548C0f009Ba3Af753ab01"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796036050,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799060050,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xdae8EcEA26a786672052f5A0A58F205555ad4e2c",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 90,
+      "chainId": 100,
+      "payloadsController": "0x9A1F491B86D09fC1484b5fab10041B189B60756b"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796036078,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799060078,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xdae8EcEA26a786672052f5A0A58F205555ad4e2c",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 16,
+      "chainId": 5000,
+      "payloadsController": "0xF089f77173A3009A98c45f49D547BF714A7B1e01"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796036128,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799060128,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xB13beD569fFDF83d223409f064ED39686C9e00C5",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 44,
+      "chainId": 9745,
+      "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796036159,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799060159,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x08B3bB6CbfE56bab4A499A1814d38E58F7005005",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 20,
+      "chainId": 196,
+      "payloadsController": "0x80e11cB895a23C901a990239E5534054C66476B5"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796036183,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799060183,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xdae8EcEA26a786672052f5A0A58F205555ad4e2c",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 9,
+      "chainId": 57073,
+      "payloadsController": "0x44D73D7C4b2f98F426Bf8B5e87628d9eE38ef0Cf"
+    },
+    {
+      "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796036224,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799060224,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xF8199F9c66ed00F1e0b00Bc9Df798Bf23A872C68",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 12,
+      "chainId": 143,
+      "payloadsController": "0x442CA936e5E6Db875357d0A16481145c96dd9a82"
+    }
+  ],
+  "ipfs": {
+    "ipfsHash": "QmUYEhzNf85y35mqiubezgLyVBRBEdVHRDwTkGtbbz14nE",
+    "description": "\n## Simple Summary\n\nTokenLogic proposes a Permissioned GHO Stability Module (GSM) that allows approved counterparties to exchange eligible assets for GHO and vice versa. The module will retain the existing GSM functionality while introducing participant-level access controls.\n\nThe first application will support USAT on Avalanche. Under this arrangement, USAT remains supplied to Aave V4 while the GSM holds waCoreUSAT, representing USAT supplied to Aave V4 through the USAT Tokenization Spoke. The proposal includes the funding and configuration needed to launch this instance.\n\n## Motivation\n\n[USAT](https://usat.io/faq/) is a USD-backed stablecoin issued by Anchorage Digital Bank, N.A.\n\nThe GSM lets an approved counterparty swap between waCoreUSAT and GHO on Avalanche while the USAT stays supplied to Aave V4.\n\nFor this initial launch, an approved counterparty will deposit USAT into the Aave V4 Tokenization Spoke and receive waCoreUSAT. The counterparty will then separately exchange waCoreUSAT for GHO through the Permissioned GSM, which will hold the waCoreUSAT. Returning GHO will allow the counterparty to recover waCoreUSAT. Redemption for underlying USAT will depend on the selected integration and available liquidity.\n\n## Specification\n\nTokenLogic proposes deploying a permissioned RemoteGSM on Avalanche to exchange waCoreUSAT for GHO and vice versa.\n\n### Funding the GSM\n\nA new GHO Reserve on Avalanche will provide GHO for the USAT GSM. The initial allocation of 65,000,000 GHO will be newly minted on Ethereum through a new GhoDirectFacilitator for Avalanche, with a 65,000,000 GHO bucket. This follows the existing practice of one GhoDirectFacilitator per remote GSM network, as for Arbitrum, Plasma and Monad, so that each facilitator's minted amount shows the GHO backing that network's GSMs. We will bridge the initial allocation to the Avalanche Collector, which will then transfer the funds to the reserve. To support this transfer, we will permanently increase the bridge limit by the initial allocation and temporarily increase the Ethereum → Avalanche lane rate limits, then restore the ongoing lane settings once the transfer is complete, as we have done previously when deploying new GSMs on Plasma, Monad, and Arbitrum.\n\n### Access and Administration\n\nThe GSM is permissioned. Each swap direction has its own access control:\n\n- **Sell:** swap waCoreUSAT for GHO.\n- **Buy:** swap GHO for waCoreUSAT.\n\nAn address can have access to one direction or to both directions. The proposal grants bidirectional swap permissions to three addresses associated with the first counterparty of the Permissioned GSM. The first two are intended for testing and will later be removed by the GHO Risk Council.\n\n- Testing address 1: [`0x1aE7FE695Fe1b71D93e0aaA0dd1CdD3890B83586`](https://snowscan.xyz/address/0x1aE7FE695Fe1b71D93e0aaA0dd1CdD3890B83586) (controlled by counterparty)\n- Testing address 2: [`0x966cAF619A159F35721b27fEE9147bE99a255991`](https://snowscan.xyz/address/0x966cAF619A159F35721b27fEE9147bE99a255991) (controlled by counterparty)\n- Final counterparty address: [`0xC7b219Ae49Fb6418576E53F9068717D4826F1A0f`](https://snowscan.xyz/address/0xC7b219Ae49Fb6418576E53F9068717D4826F1A0f) (controlled by counterparty)\n\nThe AIP gives the GHO Risk Council ([`0x8513e6F37dBc52De87b166980Fa3F50639694B60`](https://snowscan.xyz/address/0x8513e6F37dBc52De87b166980Fa3F50639694B60)) the swap access manager role. With this role, the GHO Risk Council can:\n\n- give or remove buy access, sell access, or both, for any address after the AIP executes;\n- open buys, sells, or both to all addresses, and close them again.\n\nAave Governance keeps the same role and can revoke the GHO Risk Council's role at any time.\n\nThe GSM will be deployed without a fee strategy, with buy and sell fees set to 0%. Introducing a non-zero fee will require an AIP to deploy and configure a fee strategy. Once a fee strategy is in place, the GHO Risk Council will be able to adjust fees within the limits specified below. The GHO Risk Council will also be able to adjust the exposure cap within the limits specified below.\n\nOnly the GHO Risk Council ([`0x8513e6F37dBc52De87b166980Fa3F50639694B60`](https://snowscan.xyz/address/0x8513e6F37dBc52De87b166980Fa3F50639694B60)) will be authorized to call the GHO GSM Steward's parameter-update functions.\n\n#### Initial USAT Configuration\n\n| Parameter                | Proposed Configuration                                                                                                                                                    |\n| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Network                  | Avalanche                                                                                                                                                                 |\n| Underlying Asset         | USAT                                                                                                                                                                      |\n| Underlying Asset Address | [`0x9A5926fd88F747c357738b1e82aFB46AB80f0A6b`](https://snowscan.xyz/address/0x9A5926fd88F747c357738b1e82aFB46AB80f0A6b)                                                   |\n| Aave Market              | Aave V4                                                                                                                                                                   |\n| Configured GSM Asset     | waCoreUSAT                                                                                                                                                                |\n| Receipt Token Address    | [`0x653F2541E7d51a846e92fA6F7866bA92e465a379`](https://snowscan.xyz/address/0x653F2541E7d51a846e92fA6F7866bA92e465a379)                                                   |\n| GSM Implementation       | Permissioned RemoteGSM                                                                                                                                                    |\n| GSM                      | [`0xF6b70344b92cAb2D23c96eA834bbb45ADbdd6c40`](https://snowscan.xyz/address/0xF6b70344b92cAb2D23c96eA834bbb45ADbdd6c40)                                                   |\n| GHO GSM Steward          | [`0x07ad9BEA5626ceAbcf857aaB1e398dd2327C901b`](https://snowscan.xyz/address/0x07ad9BEA5626ceAbcf857aaB1e398dd2327C901b)                                                   |\n| GSM Registry             | The AIP adds the GSM to the Avalanche GsmRegistry [`0x0a0dFf46122dFdc2aF0D5D66f23BA8f78bf17edF`](https://snowscan.xyz/address/0x0a0dFf46122dFdc2aF0D5D66f23BA8f78bf17edF) |\n\n#### Liquidity and Economic Parameters\n\n| Parameter                          | Proposed Configuration                                                                                                                                        |\n| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| GHO Reserve                        | [`0x15f22f39FD7b3612840cF0De49b6f9C4879Aa642`](https://snowscan.xyz/address/0x15f22f39FD7b3612840cF0De49b6f9C4879Aa642)                                       |\n| Remote GSM Draw Limit              | 25,000,000 GHO                                                                                                                                                |\n| Initial GHO Funding                | 65,000,000 GHO                                                                                                                                                |\n| GHO Funding Source                 | New GhoDirectFacilitator on Ethereum: [`0x207b377b904D5e227337F7E708e27Dfa34F6381A`](https://etherscan.io/address/0x207b377b904D5e227337F7E708e27Dfa34F6381A) |\n| waCoreUSAT Exposure Cap            | 20,000,000 waCoreUSAT                                                                                                                                         |\n| Buy Fee (GHO → waCoreUSAT)         | 0%                                                                                                                                                            |\n| Sell Fee (waCoreUSAT → GHO)        | 0%                                                                                                                                                            |\n| Pricing Strategy                   | [`0x863F2106C5543266b43991Fe842551B0E30FBF0d`](https://snowscan.xyz/address/0x863F2106C5543266b43991Fe842551B0E30FBF0d)                                       |\n| Receipt Token Conversion           | at `convertToAssets()` rate                                                                                                                                   |\n| Fee and Yield Recipient            | Configured treasury: [`0x5ba7fd868c40c16f7aDfAe6CF87121E13FC2F7a0`](https://snowscan.xyz/address/0x5ba7fd868c40c16f7aDfAe6CF87121E13FC2F7a0)                  |\n| Fee Strategy                       | no fee strategy (both fees are 0%)                                                                                                                            |\n| Automatic Freeze Strategy / Oracle | no automatic freeze strategy - price is hardcoded to 1                                                                                                        |\n\n#### Bridge Configuration\n\n| Parameter                                                    | Proposed Configuration                                                                                                                                |\n| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Funding Route and Bridge Endpoint Source                     | [`0x7F2f96fcdC3A29Be75938d2aC3D92E7006919fe6`](https://etherscan.io/address/0x7F2f96fcdC3A29Be75938d2aC3D92E7006919fe6) (Mainnet AaveGhoCcipBridge)   |\n| Funding Route and Bridge Endpoint Destination                | [`0xaf9F841De7477F35D6339943C1E6f0c101bcA621`](https://snowscan.xyz/address/0xaf9F841De7477F35D6339943C1E6f0c101bcA621) (Avalanche AaveGhoCcipBridge) |\n| Initial Inbound Capacity, Ethereum from Avalanche (GHO)      | 5,000,000 (unchanged)                                                                                                                                 |\n| Initial Outbound Capacity, Ethereum → Avalanche (GHO)        | 71,500,000 (Initial GHO funding \\* 110%)                                                                                                              |\n| Initial Outbound Refill Rate, Ethereum → Avalanche (GHO/s)   | 64,999,999 (initial GHO funding - 1)                                                                                                                  |\n| Ongoing Inbound Capacity (GHO)                               | 5,000,000 (current)                                                                                                                                   |\n| Ongoing Outbound Capacity (GHO)                              | 5,000,000 (current)                                                                                                                                   |\n| Ongoing Refill Rate (GHO/s)                                  | 1,000 (current)                                                                                                                                       |\n| Ethereum Bridge Limit (GHO)                                  | 265,000,000 ([Current](https://etherscan.io/address/0x06179f7C1be40863405f374E7f5F8806c728660A#readProxyContract#F4) + Initial GHO Funding)           |\n| Transition to Ongoing Settings                               | After the initial funding transfer                                                                                                                    |\n| Avalanche Bridge Destination Gas Limit                       | 750,000                                                                                                                                               |\n| Bridge Bucket Capacity on other GHO networks (GHO)           | +65,000,000 (to 265,000,000) on Avalanche, Arbitrum, Base, Gnosis, Ink, Mantle, Plasma, X Layer and Monad                                             |\n| Initial Inbound Capacity, Avalanche from Ethereum (GHO)      | 71,500,000 (Initial GHO funding \\* 110%)                                                                                                              |\n| Initial Inbound Refill Rate, Avalanche from Ethereum (GHO/s) | 64,999,999 (initial GHO funding - 1)                                                                                                                  |\n\n#### Administration and Permissions\n\n| Parameter                         | Proposed Configuration                                                                                                                                                                                                                                                                                                    |\n| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Configuration Administrator       | Governance [`0x3C06dce358add17aAf230f2234bCCC4afd50d090`](https://snowscan.xyz/address/0x3C06dce358add17aAf230f2234bCCC4afd50d090), with delegated GHO Risk Council [`0x8513e6F37dBc52De87b166980Fa3F50639694B60`](https://snowscan.xyz/address/0x8513e6F37dBc52De87b166980Fa3F50639694B60) permissions as proposed below |\n| Reserve Limit Manager             | GHO Risk Council [`0x8513e6F37dBc52De87b166980Fa3F50639694B60`](https://snowscan.xyz/address/0x8513e6F37dBc52De87b166980Fa3F50639694B60); LIMIT_MANAGER_ROLE                                                                                                                                                              |\n| Steward Exposure Cap Change Limit | ±100%                                                                                                                                                                                                                                                                                                                     |\n| Steward Buy/Sell Fee Change Limit | ±0.5 percentage points for each direction (after AIP approved fee strategy)                                                                                                                                                                                                                                               |\n| Freeze Authority                  | Governance                                                                                                                                                                                                                                                                                                                |\n| Seizure Authority                 | Governance [`0x3C06dce358add17aAf230f2234bCCC4afd50d090`](https://snowscan.xyz/address/0x3C06dce358add17aAf230f2234bCCC4afd50d090), through an AIP that grants the liquidator role and seizes                                                                                                                             |\n| Treasury Address                  | [`0x5ba7fd868c40c16f7aDfAe6CF87121E13FC2F7a0`](https://snowscan.xyz/address/0x5ba7fd868c40c16f7aDfAe6CF87121E13FC2F7a0); same configured recipient for fees and applicable yield                                                                                                                                          |\n\nThe proposed exposure-cap and fee adjustment limits allow increases and decreases, as defined in [this post](https://governance.aave.com/t/arfc-gho-stewards/16466/11).\n\n#### Execution Order\n\n- Ethereum Part 1 raises the bridge limit and widens the Ethereum → Avalanche outbound limit.\n- Ethereum Part 2 mints 65,000,000 GHO through the new GhoDirectFacilitator, bridges it to the Avalanche Collector, and restores the Ethereum → Avalanche lane. It reverts until Ethereum Part 1 has executed.\n- Avalanche Part 1 must execute before the CCIP message arrives. Otherwise the inbound limit rejects the transfer, and the delivery must be retried manually on https://ccip.chain.link/.\n- Avalanche Part 2 reverts until the bridged GHO reaches the Avalanche Collector. It then funds the reserve, configures the GSM and restores the Ethereum → Avalanche lane.\n- The bucket capacity payloads for Avalanche, Arbitrum, Base, Gnosis, Ink, Mantle, Plasma, X Layer and Monad are independent and can execute at any time.\n\n## References\n\n- Implementation: [AaveV3Ethereum Part 1](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/AaveV3Ethereum_PermissionedGSMUSATAvalanche_20261109_Part1.sol), [AaveV3Ethereum Part 2](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/AaveV3Ethereum_PermissionedGSMUSATAvalanche_20261109_Part2.sol), [AaveV3Avalanche Part 1](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/AaveV3Avalanche_PermissionedGSMUSATAvalanche_20261109_Part1.sol), [AaveV3Avalanche Part 2](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/AaveV3Avalanche_PermissionedGSMUSATAvalanche_20261109_Part2.sol), [AaveV3Avalanche](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Avalanche_PermissionedGSMUSATAvalanche_20261109.sol), [AaveV3Arbitrum](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Arbitrum_PermissionedGSMUSATAvalanche_20261109.sol), [AaveV3Base](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Base_PermissionedGSMUSATAvalanche_20261109.sol), [AaveV3Gnosis](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Gnosis_PermissionedGSMUSATAvalanche_20261109.sol), [AaveV3Ink](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Ink_PermissionedGSMUSATAvalanche_20261109.sol), [AaveV3Mantle](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Mantle_PermissionedGSMUSATAvalanche_20261109.sol), [AaveV3Plasma](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Plasma_PermissionedGSMUSATAvalanche_20261109.sol), [AaveV3XLayer](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3XLayer_PermissionedGSMUSATAvalanche_20261109.sol), [AaveV3Monad](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Monad_PermissionedGSMUSATAvalanche_20261109.sol)\n- Tests: [AaveV3Ethereum Part 1](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/AaveV3Ethereum_PermissionedGSMUSATAvalanche_20261109_Part1.t.sol), [AaveV3Ethereum Part 2](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/AaveV3Ethereum_PermissionedGSMUSATAvalanche_20261109_Part2.t.sol), [AaveV3Avalanche Part 1](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/AaveV3Avalanche_PermissionedGSMUSATAvalanche_20261109_Part1.t.sol), [AaveV3Avalanche Part 2](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/AaveV3Avalanche_PermissionedGSMUSATAvalanche_20261109_Part2.t.sol), [AaveV3Avalanche](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Avalanche_PermissionedGSMUSATAvalanche_20261109.t.sol), [AaveV3Arbitrum](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Arbitrum_PermissionedGSMUSATAvalanche_20261109.t.sol), [AaveV3Base](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Base_PermissionedGSMUSATAvalanche_20261109.t.sol), [AaveV3Gnosis](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Gnosis_PermissionedGSMUSATAvalanche_20261109.t.sol), [AaveV3Ink](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Ink_PermissionedGSMUSATAvalanche_20261109.t.sol), [AaveV3Mantle](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Mantle_PermissionedGSMUSATAvalanche_20261109.t.sol), [AaveV3Plasma](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Plasma_PermissionedGSMUSATAvalanche_20261109.t.sol), [AaveV3XLayer](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3XLayer_PermissionedGSMUSATAvalanche_20261109.t.sol), [AaveV3Monad](https://github.com/aave-dao/aave-proposals-v3/blob/5a8023cda2b09a9d414d1f7a5dfb1ee7409543e0/src/20261109_Multi_PermissionedGSMUSATAvalanche/bucket-updates/AaveV3Monad_PermissionedGSMUSATAvalanche_20261109.t.sol)\n- [Snapshot](https://snapshot.org/#/s:aavedao.eth/proposal/0x3a61c64d6f7d0546d76c8b7d93d29becf262a30240109c4ea9fa8d067ad6c2e2)\n- Audits: [Certora](https://github.com/aave-dao/gho-origin/blob/678c1d7be9a1ba61c5f8fe9a6a3ea286119a3716/audits/2026-11-06_PermissionedGSM_Certora.pdf), [Pashov](https://github.com/aave-dao/gho-origin/blob/678c1d7be9a1ba61c5f8fe9a6a3ea286119a3716/audits/2026-10-28_PermissionedGSM_Pashov.pdf)\n- [Discussion](https://governance.aave.com/t/arfc-permissioned-gsm-usat-aave-v4-avalanche/25852)\n\n## Copyright\n\nCopyright and related rights waived via [CC0](https://creativecommons.org/publicdomain/zero/1.0/).\n",
+    "title": "Permissioned GSM: USAT on Aave V4 Avalanche",
+    "author": "TokenLogic",
+    "discussions": "https://governance.aave.com/t/arfc-permissioned-gsm-usat-aave-v4-avalanche/25852",
+    "snapshot": "https://snapshot.org/#/s:aavedao.eth/proposal/0x3a61c64d6f7d0546d76c8b7d93d29becf262a30240109c4ea9fa8d067ad6c2e2",
+    "originalIpfsHash": "0x5c1df3bd468357e59364c59448e1c0f629208200ec2dc0fe553d225ebfa3aa7b"
+  },
+  "proposal": {
+    "id": 547,
+    "votingDuration": 259200,
+    "creationTime": 1796048627,
+    "accessLevel": 1,
+    "state": 1,
+    "queuingTime": 0,
+    "ipfsHash": "0x5c1df3bd468357e59364c59448e1c0f629208200ec2dc0fe553d225ebfa3aa7b",
+    "initialPayloads": [
+      {
+        "id": 504,
+        "chainId": 1,
+        "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+      },
+      {
+        "id": 505,
+        "chainId": 1,
+        "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+      },
+      {
+        "id": 135,
+        "chainId": 43114,
+        "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+      },
+      {
+        "id": 136,
+        "chainId": 43114,
+        "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+      },
+      {
+        "id": 137,
+        "chainId": 43114,
+        "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+      },
+      {
+        "id": 145,
+        "chainId": 42161,
+        "payloadsController": "0x89644CA1bB8064760312AE4F03ea41b05dA3637C"
+      },
+      {
+        "id": 127,
+        "chainId": 8453,
+        "payloadsController": "0x2DC219E716793fb4b21548C0f009Ba3Af753ab01"
+      },
+      {
+        "id": 90,
+        "chainId": 100,
+        "payloadsController": "0x9A1F491B86D09fC1484b5fab10041B189B60756b"
+      },
+      {
+        "id": 16,
+        "chainId": 5000,
+        "payloadsController": "0xF089f77173A3009A98c45f49D547BF714A7B1e01"
+      },
+      {
+        "id": 44,
+        "chainId": 9745,
+        "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
+      },
+      {
+        "id": 20,
+        "chainId": 196,
+        "payloadsController": "0x80e11cB895a23C901a990239E5534054C66476B5"
+      },
+      {
+        "id": 9,
+        "chainId": 57073,
+        "payloadsController": "0x44D73D7C4b2f98F426Bf8B5e87628d9eE38ef0Cf"
+      },
+      {
+        "id": 12,
+        "chainId": 143,
+        "payloadsController": "0x442CA936e5E6Db875357d0A16481145c96dd9a82"
+      }
+    ],
+    "snapshotBlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+    "canceledAt": 0,
+    "votingActivationTime": 0,
+    "votingChainId": 43114,
+    "votingMachineData": {
+      "id": 547,
+      "forVotes": "0",
+      "againstVotes": "0",
+      "startTime": 0,
+      "endTime": 0,
+      "votingClosedAndSentBlockNumber": 0,
+      "votingClosedAndSentTimestamp": 0,
+      "l1BlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "strategy": "0x6771B74568181f6042C9e5CFF98f62e7Ce40482e",
+      "sentToGovernance": false,
+      "createdBlock": 0,
+      "votedInfo": {
+        "support": false,
+        "votingPower": "0"
+      },
+      "votingAssets": [
+        "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9",
+        "0x4da27a545c0c5B758a6BA100e3a049001de870f5",
+        "0xA700b4eB416Be35b2911fd5Dee80678ff64fF6C9"
+      ],
+      "hasRequiredRoots": false
+    },
+    "isFinished": false,
+    "lastUpdatedTimestamp": 1796051437,
+    "cancellationFee": 50000000000000000
+  }
+}

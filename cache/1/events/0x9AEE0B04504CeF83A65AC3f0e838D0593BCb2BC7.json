@@ -79792,5 +79792,53 @@
     "transactionIndex": 172,
     "logIndex": 517,
     "removed": false
+  },
+  {
+    "eventName": "ProposalCreated",
+    "args": {
+      "proposalId": "547",
+      "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+      "accessLevel": 1,
+      "ipfsHash": "0x5c1df3bd468357e59364c59448e1c0f629208200ec2dc0fe553d225ebfa3aa7b"
+    },
+    "address": "0x9aee0b04504cef83a65ac3f0e838d0593bcb2bc7",
+    "topics": [
+      "0xcc914becfa276bbc067049bf8db2d34ebbdc1bafa851e4d4936aaed376c08dbe",
+      "0x0000000000000000000000000000000000000000000000000000000000000223",
+      "0x0000000000000000000000002cc1ade245020fc5aae66ad443e1f66e01c54df1",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x5c1df3bd468357e59364c59448e1c0f629208200ec2dc0fe553d225ebfa3aa7b",
+    "blockHash": "0x48a35a0909635c7dd1dd0991d4dc619aa5c0fe3aa7a7570b2f7e3e8c4d124efd",
+    "blockNumber": "26528669",
+    "blockTimestamp": "1796048627",
+    "transactionHash": "0x9d9282ef7161c31b06dc02fee24b89ac0b7d8b509ce5ed2a0378621427308ffc",
+    "transactionIndex": 106,
+    "logIndex": 109,
+    "removed": false
+  },
+  {
+    "eventName": "ProposalCreated",
+    "args": {
+      "proposalId": "548",
+      "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+      "accessLevel": 1,
+      "ipfsHash": "0x0bfe49a681d4b7d85522fe50e74db009cedb978eb18fe17e88f7b91464f37fb3"
+    },
+    "address": "0x9aee0b04504cef83a65ac3f0e838d0593bcb2bc7",
+    "topics": [
+      "0xcc914becfa276bbc067049bf8db2d34ebbdc1bafa851e4d4936aaed376c08dbe",
+      "0x0000000000000000000000000000000000000000000000000000000000000224",
+      "0x0000000000000000000000002cc1ade245020fc5aae66ad443e1f66e01c54df1",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x0bfe49a681d4b7d85522fe50e74db009cedb978eb18fe17e88f7b91464f37fb3",
+    "blockHash": "0xdf5ff694eec6ff9b6f8db08f2f8b2798337af2c537cc9393a1813b184eea0d1f",
+    "blockNumber": "26528672",
+    "blockTimestamp": "1796048663",
+    "transactionHash": "0x9a32ba019eb5a82e3a4b945844d9094173f4c0cfbcb438abcd58596ca8abcfc8",
+    "transactionIndex": 163,
+    "logIndex": 531,
+    "removed": false
   }
 ]
