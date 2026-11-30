@@ -384,11 +384,11 @@
       "againstVotes": "0",
       "startTime": 1795793501,
       "endTime": 1796052701,
-      "votingClosedAndSentBlockNumber": 0,
-      "votingClosedAndSentTimestamp": 0,
+      "votingClosedAndSentBlockNumber": 101816942,
+      "votingClosedAndSentTimestamp": 1796052725,
       "l1BlockHash": "0xcb656958e3dde7aa443c5433c87d33b09502d0d6a43b4780b5e96e89378cf669",
       "strategy": "0x6771B74568181f6042C9e5CFF98f62e7Ce40482e",
-      "sentToGovernance": false,
+      "sentToGovernance": true,
       "createdBlock": 101553289,
       "votedInfo": {
         "support": false,
@@ -402,7 +402,7 @@
       "hasRequiredRoots": true
     },
     "isFinished": true,
-    "lastUpdatedTimestamp": 1796051437,
+    "lastUpdatedTimestamp": 1796062407,
     "cancellationFee": 50000000000000000
   }
 }

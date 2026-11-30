@@ -203,5 +203,17 @@
       "chainId": 1,
       "hashLoading": false
     }
+  },
+  "546_4": {
+    "type": 4,
+    "title": "",
+    "timestamp": 1796052701,
+    "addresses": null,
+    "txInfo": {
+      "id": 546,
+      "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "chainId": 43114,
+      "hashLoading": false
+    }
   }
 }
