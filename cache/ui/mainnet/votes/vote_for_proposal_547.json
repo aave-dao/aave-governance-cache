@@ -2,6 +2,46 @@
   "votes": [
     {
       "proposalId": 547,
+      "address": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+      "support": true,
+      "votingPower": 91984.68905582,
+      "transactionHash": "0x5c07d0f524127d7383088a2b1d9596025856198bd65ee5407f5f72dd3b285746",
+      "blockNumber": 101985829,
+      "chainId": 43114,
+      "ensName": "tokenlogic.eth"
+    },
+    {
+      "proposalId": 547,
+      "address": "0x3676E9b6A38c5526eddA4a89763Dd97b5813574d",
+      "support": true,
+      "votingPower": 25000.4864,
+      "transactionHash": "0xdeae48cf2321df90932f1a6d670af01877999b0b5f869c53207bf2eff6223d0e",
+      "blockNumber": 101985075,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 547,
+      "address": "0xcB15649D7B7a1eb01fb1ACD14809de6cF82Aa1A0",
+      "support": true,
+      "votingPower": 0.0014414702,
+      "transactionHash": "0x2789c929faeda798782321706639392628a47fa40df84d6b85c6854f86dbe1be",
+      "blockNumber": 101983072,
+      "chainId": 43114,
+      "ensName": "hememix.eth"
+    },
+    {
+      "proposalId": 547,
+      "address": "0x8b37a5Af68D315cf5A64097D96621F64b5502a22",
+      "support": true,
+      "votingPower": 76510.82945753,
+      "transactionHash": "0xcfde602348cd5dd7c077838fca3f88881f563ba41b5a4d2f46a10e9c2623c65f",
+      "blockNumber": 101977238,
+      "chainId": 43114,
+      "ensName": "aretagov.eth"
+    },
+    {
+      "proposalId": 547,
       "address": "0x7AE109A63ff4DC852e063a673b40BED85D22E585",
       "support": true,
       "votingPower": 9999.9999,
