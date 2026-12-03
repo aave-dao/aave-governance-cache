@@ -1,0 +1,422 @@
+{
+  "payloads": [
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289263,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313263,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xF3D6a549A20253Adb71d6aCf3141F1d730cFf0D1",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        },
+        {
+          "target": "0xf2dEeFAcdefd165819A5885A93bB2ad2c0ccDaA5",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 509,
+      "chainId": 1,
+      "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289324,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313324,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xcDAdEFF9956aa49823FF76c607b42b2a056483FB",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 155,
+      "chainId": 137,
+      "payloadsController": "0x401B5D0294E23637c18fcc38b1Bca814CDa2637C"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289381,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313381,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xbdD16e303086c76AdeFAECf3Fb022854f9E8Fd53",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 138,
+      "chainId": 43114,
+      "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289433,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313433,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xA86f7De9A33A9d69F39c87D21054d7De47e4D7F1",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 103,
+      "chainId": 10,
+      "payloadsController": "0x0E1a3Af1f9cC76A62eD31eDedca291E63632e7c4"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289482,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313482,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x784865331C248489AA66aaf77d227d2064244ECE",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 147,
+      "chainId": 42161,
+      "payloadsController": "0x89644CA1bB8064760312AE4F03ea41b05dA3637C"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289530,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313530,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xE0AE7706Ec05B398beb05C03f07527f59f073F7E",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 128,
+      "chainId": 8453,
+      "payloadsController": "0x2DC219E716793fb4b21548C0f009Ba3Af753ab01"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289570,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313570,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x54B86Ea351b889C94Ad5C7D89505c61dB56207a2",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 91,
+      "chainId": 100,
+      "payloadsController": "0x9A1F491B86D09fC1484b5fab10041B189B60756b"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289607,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313607,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x9846285FeCAcc865bF677AA1C3BAC58d81f6019E",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 36,
+      "chainId": 59144,
+      "payloadsController": "0x3BcE23a1363728091bc57A58a226CF2940C2e074"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289646,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313646,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xBc9bf6b2052a025344E375f5A00e31CF378794eD",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 45,
+      "chainId": 9745,
+      "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289694,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313694,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x1412AEc0fC996740944B114BfB9FAf50526a83f1",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 17,
+      "chainId": 5000,
+      "payloadsController": "0xF089f77173A3009A98c45f49D547BF714A7B1e01"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289724,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313724,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x4f11c9cE8fa94d71612521F635EBEd31C075e7E7",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 14,
+      "chainId": 4326,
+      "payloadsController": "0x80e11cB895a23C901a990239E5534054C66476B5"
+    },
+    {
+      "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796289764,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1799313764,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x7c24175d7B178AA898735eDB62fECB1dDfc369BD",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 13,
+      "chainId": 143,
+      "payloadsController": "0x442CA936e5E6Db875357d0A16481145c96dd9a82"
+    }
+  ],
+  "ipfs": {
+    "ipfsHash": "QmYxHTQTRKWiCq7rigeMUpAbLZ82LfuRVKcCb6hXpSrcoS",
+    "description": "\n## Simple Summary\n\nLlamaRisk proposes updating the `snapshotRatio` to address stale snapshots and the growing drift between the CAPO upper bound and the current ratio across Aave V3. This update addresses the risk stemming from the widening spread, where, in the event of an inflation attack, collateral could become materially overpriced, potentially resulting in undercollateralized positions and bad debt for the protocol.\n\nThis follows a previous snapshot update round conducted as part of the same monitoring process, which is [available here](https://governance.aave.com/t/direct-to-aip-capo-snapshotratio-update-across-aave-v3/24854).\n\n## Motivation\n\nThe spread between the CAPO upper bound and the current exchange rate for yield-bearing assets on Aave has widened due to a combination of high `maxYearlyRatioGrowthPercent` values and outdated snapshots. In the event of an inflation attack, where an adversary artificially pushes the underlying exchange-rate source upward, the collateral may become overpriced. The amount of borrows that can be accumulated against this overpriced collateral is directly driven by the magnitude of the spread between the current exchange rate and the CAPO upper bound. If the spread becomes sufficiently large, the position may become undercollateralized once the exchange rate normalizes, potentially resulting in bad debt for the protocol.\n\nThe deficit trigger condition can be expressed as:\n\n`1 / ((1 + spread) * (1 + LB)) < maxLT`\n\nHere, LT is chosen instead of LTV to capture the worst-case scenario, where the attacker HF approaches 1. The spread is defined as:\n\n`spread = (cap - currentRatio) / currentRatio`\n\nRunning the deficit-trigger condition over every CAPO instance across Aave V3, we’ve identified the following reserves. In addition, assets projected to meet this condition within the next 30 days, based on current APY trends, have also been selected for a snapshot ratio refresh.\n\n| Instance       | Asset     | Current Ratio | Calculated Cap Ratio |  Spread |  maxLT |     LB | Days since last snapshot |\n| -------------- | --------- | ------------: | -------------------: | ------: | -----: | -----: | -----------------------: |\n| Optimism       | wstETH    |      1.250280 |             1.468918 | 17.49 % | 95.0 % | 1.00 % |                   1016 d |\n| MegaETH        | wstETH    |      1.250203 |             1.326221 |  6.08 % | 96.0 % | 1.00 % |                    312 d |\n| Arbitrum       | wstETH    |      1.250280 |             1.319320 |  5.52 % | 96.0 % | 1.00 % |                    283 d |\n| Plasma         | sUSDe     |      1.260304 |             1.343378 |  6.59 % | 94.1 % | 1.70 % |                    228 d |\n| Mantle         | sUSDe     |      1.260303 |             1.343374 |  6.59 % | 92.0 % | 4.00 % |                    228 d |\n| Ethereum Prime | wstETH    |      1.250280 |             1.307965 |  4.61 % | 96.5 % | 1.00 % |                    269 d |\n| Ethereum Prime | tETH      |      1.008188 |             1.069321 |  6.06 % | 94.0 % | 2.00 % |                    542 d |\n| Base           | wstETH    |      1.250203 |             1.319382 |  5.53 % | 95.0 % | 1.00 % |                    283 d |\n| Base           | cbETH     |      1.144960 |             1.194055 |  4.29 % | 95.0 % | 2.00 % |                    283 d |\n| Avalanche      | sUSDe     |      1.260323 |             1.343458 |  6.60 % | 91.0 % | 4.00 % |                    228 d |\n| Base           | weETH     |      1.109016 |             1.162295 |  4.80 % | 95.0 % | 1.25 % |                    283 d |\n| Linea          | wstETH    |      1.250280 |             1.306352 |  4.48 % | 95.5 % | 1.00 % |                    229 d |\n| Arbitrum       | weETH     |      1.109016 |             1.162193 |  4.79 % | 95.0 % | 1.00 % |                    283 d |\n| Monad          | wstETH    |      1.250203 |             1.296369 |  3.69 % | 96.0 % | 1.00 % |                    163 d |\n| Ethereum Core  | wstETH    |      1.250280 |             1.307965 |  4.61 % | 95.0 % | 1.00 % |                    269 d |\n| Ethereum Core  | rETH      |      1.176508 |             1.228707 |  4.44 % | 95.0 % | 1.00 % |                    228 d |\n| Ethereum Core  | sUSDe     |      1.260436 |             1.312696 |  4.15 % | 94.0 % | 2.00 % |                    228 d |\n| Ethereum Core  | osETH     |      1.083835 |             1.127640 |  4.04 % | 95.0 % | 1.00 % |                    228 d |\n| Ethereum Core  | weETH     |      1.109064 |             1.152185 |  3.89 % | 95.0 % | 1.00 % |                    228 d |\n| Plasma         | syrupUSDT |      1.154596 |             1.201640 |  4.07 % | 92.0 % | 4.00 % |                    414 d |\n| Ethereum Core  | syrupUSDT |      1.154715 |             1.200802 |  3.99 % | 92.0 % | 4.00 % |                    399 d |\n| Ethereum Core  | cbETH     |      1.145032 |             1.184832 |  3.48 % | 95.0 % | 1.00 % |                    228 d |\n| Linea          | ezETH     |      1.090060 |             1.149458 |  5.45 % | 93.0 % | 1.00 % |                    229 d |\n| Monad          | weETH     |      1.109016 |             1.143951 |  3.15 % | 95.0 % | 1.00 % |                    163 d |\n| Mantle         | syrupUSDT |      1.154595 |             1.194211 |  3.43 % | 92.0 % | 4.00 % |                    324 d |\n| Avalanche      | sAVAX     |      1.296998 |             1.337391 |  3.11 % | 95.0 % | 1.00 % |                    228 d |\n| Gnosis         | sDAI      |      1.268817 |             1.309674 |  3.22 % | 92.0 % | 4.00 % |                    228 d |\n| Monad          | sUSDe     |      1.260340 |             1.297145 |  2.92 % | 92.0 % | 4.00 % |                    162 d |\n| Gnosis         | wstETH    |      1.250203 |             1.306174 |  4.48 % | 93.0 % | 1.00 % |                    228 d |\n| Polygon        | wstETH    |      1.250280 |             1.306230 |  4.47 % | 93.0 % | 1.00 % |                    228 d |\n\n## Specification\n\nThe proposal refreshes the `snapshotRatio` and `snapshotTimestamp` for the reserves listed above, anchoring the cap to recent on-chain readings rather than year-old reference points. The new snapshot for each adapter is selected from the historical `getRatio()` series such that all validation predicates of `_setCapParameters` are respected:\n\n- the new timestamp is strictly greater than the stored one,\n- is at least `MINIMUM_SNAPSHOT_DELAY` seconds in the past,\n- is no more than `MAXIMUM_SNAPSHOT_TERM` (180 days) in the past,\n- the new ratio is non-zero, and `snapshotRatio <= currentRatio`.\n\n| Instance       | Asset     | Current SnapshotRatio | New SnapshotRatio     | Current SnapshotTimestamp | New SnapshotTimestamp     |\n| -------------- | --------- | --------------------- | --------------------- | ------------------------- | ------------------------- |\n| Arbitrum       | weETH     | `1088393341385115561` | `1107994264294011870` | `1771345811` (2026-02-17) | `1794543473` (2026-11-13) |\n| Arbitrum       | wstETH    | `1227259738293014024` | `1249055743642801344` | `1771345811` (2026-02-17) | `1794543481` (2026-11-13) |\n| Avalanche      | sAVAX     | `1258004893989529449` | `1294427577102247540` | `1776080367` (2026-04-13) | `1794497185` (2026-11-12) |\n| Avalanche      | sUSDe     | `1227006247957361173` | `1257748665809615287` | `1776080378` (2026-04-13) | `1794497202` (2026-11-12) |\n| Base           | cbETH     | `1123263823685699828` | `1143957809660634204` | `1771307347` (2026-02-17) | `1794585495` (2026-11-13) |\n| Base           | weETH     | `1088379838933126642` | `1107994252142483435` | `1771307347` (2026-02-17) | `1794585511` (2026-11-13) |\n| Base           | wstETH    | `1227182231483433137` | `1249055743642801344` | `1771307347` (2026-02-17) | `1794585523` (2026-11-13) |\n| Ethereum Core  | cbETH     | `1127672723490107311` | `1143957809660634204` | `1776097967` (2026-04-13) | `1794585335` (2026-11-13) |\n| Ethereum Core  | osETH     | `1069243791626177773` | `1082895853418940374` | `1776100271` (2026-04-13) | `1794587567` (2026-11-13) |\n| Ethereum Core  | rETH      | `1161297025018026367` | `1175671207603478936` | `1776100271` (2026-04-13) | `1794587567` (2026-11-13) |\n| Ethereum Core  | sUSDe     | `1227131992751411096` | `1257886063370484119` | `1776098039` (2026-04-13) | `1794499067` (2026-11-12) |\n| Ethereum Core  | syrupUSDT | `1099237959474338773` | `1152597603162979318` | `1761301343` (2025-10-24) | `1794585395` (2026-11-13) |\n| Ethereum Core  | weETH     | `1092511275951548029` | `1108075171945183061` | `1776098051` (2026-04-13) | `1794585395` (2026-11-13) |\n| Ethereum Core  | wstETH    | `1228282498700325540` | `1249147186214455561` | `1772535659` (2026-03-03) | `1794585407` (2026-11-13) |\n| Ethereum Prime | tETH      | `1002302911335141630` | `1008036065750874415` | `1748925539` (2025-06-03) | `1794499079` (2026-11-12) |\n| Ethereum Prime | wstETH    | `1228282498700325540` | `1249147186214455561` | `1772535659` (2026-03-03) | `1794585407` (2026-11-13) |\n| Gnosis         | sDAI      | `1234933736953001411` | `1266494244810519454` | `1776087275` (2026-04-13) | `1794591825` (2026-11-13) |\n| Gnosis         | wstETH    | `1231706743820320505` | `1249055743642801344` | `1776087290` (2026-04-13) | `1794591840` (2026-11-13) |\n| Linea          | ezETH     | `1076090972297786741` | `1089063045408872681` | `1776040248` (2026-04-13) | `1794514538` (2026-11-12) |\n| Linea          | wstETH    | `1231706743820320505` | `1249055743642801344` | `1776040336` (2026-04-13) | `1794514542` (2026-11-12) |\n| Mantle         | sUSDe     | `1227013966208500235` | `1257728613880767476` | `1776095860` (2026-04-13) | `1794499060` (2026-11-12) |\n| Mantle         | syrupUSDT | `1110788277783283832` | `1152444458210655858` | `1767755099` (2026-01-07) | `1794585472` (2026-11-13) |\n| MegaETH        | wstETH    | `1224765524214769828` | `1249055743642801344` | `1768797011` (2026-01-19) | `1794590841` (2026-11-13) |\n| Monad          | sUSDe     | `1235842174724291123` | `1257934299434487912` | `1781779295` (2026-06-18) | `1794588022` (2026-11-13) |\n| Monad          | weETH     | `1097197043704895136` | `1107994252142483435` | `1781683096` (2026-06-17) | `1794588031` (2026-11-13) |\n| Monad          | wstETH    | `1237177964998796368` | `1249055743642801344` | `1781683096` (2026-06-17) | `1794588033` (2026-11-13) |\n| Optimism       | wstETH    | `1157105995453941980` | `1249147186214455561` | `1707992685` (2024-02-15) | `1794584773` (2026-11-13) |\n| Plasma         | sUSDe     | `1227017473582880624` | `1257730275074529440` | `1776095930` (2026-04-13) | `1794497440` (2026-11-12) |\n| Plasma         | syrupUSDT | `1096519278600264915` | `1152446129839448695` | `1760005389` (2025-10-09) | `1794583851` (2026-11-13) |\n| Polygon        | wstETH    | `1231787423404290591` | `1249147186214455561` | `1776095275` (2026-04-13) | `1794584856` (2026-11-13) |\n\nBoth Ethereum Core and Ethereum Prime markets utilize the same CAPO for [wstETH](https://etherscan.io/address/0xe1D97bF61901B075E9626c8A2340a7De385861Ef), [sUSDe](https://etherscan.io/address/0x42bc86f2f08419280a99d8fbEa4672e7c30a86ec) and [tETH](https://etherscan.io/address/0x85968026294b8f8Fb86d6bF3Cda079f9376aD05A), so a single update to each adapter applies to both markets.\n\nThe Ethereum [wstETH](https://etherscan.io/address/0xe1D97bF61901B075E9626c8A2340a7De385861Ef), [weETH](https://etherscan.io/address/0x87625393534d5C102cADB66D37201dF24cc26d4C) and [sUSDe](https://etherscan.io/address/0x42bc86f2f08419280a99d8fbEa4672e7c30a86ec) CAPOs and the Avalanche [sAVAX](https://snowscan.xyz/address/0xB2B332f27e4B7305649a228C31Ed9858c5a6bAD9) CAPO are also used by Aave V4 spokes (wstETH: Main, Bluechip and Lido; weETH: Main and EtherFi; sUSDe: Ethena Correlated and Ethena Ecosystem; sAVAX: AVAX Correlated), so the updated parameters apply to those V4 reserves as well.\n\n## Disclosure\n\nThis review was independently prepared by LlamaRisk, a DeFi risk service provider funded in part by the Aave DAO. LlamaRisk is not directly affiliated with the protocol(s) reviewed in this assessment and did not receive any compensation from the protocol(s) or their affiliated entities for this work.\n\nThe information provided should not be construed as legal, financial, tax, or professional advice.\n\n## References\n\n- Implementation: [AaveV3Ethereum](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Ethereum_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3EthereumLido](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3EthereumLido_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Polygon](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Polygon_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Avalanche](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Avalanche_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Optimism](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Optimism_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Arbitrum](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Arbitrum_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Base](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Base_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Gnosis](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Gnosis_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Linea](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Linea_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Plasma](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Plasma_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Mantle](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Mantle_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3MegaEth](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3MegaEth_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol), [AaveV3Monad](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Monad_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.sol)\n- Tests: [AaveV3Ethereum](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Ethereum_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3EthereumLido](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3EthereumLido_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Polygon](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Polygon_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Avalanche](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Avalanche_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Optimism](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Optimism_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Arbitrum](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Arbitrum_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Base](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Base_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Gnosis](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Gnosis_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Linea](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Linea_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Plasma](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Plasma_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Mantle](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Mantle_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3MegaEth](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3MegaEth_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol), [AaveV3Monad](https://github.com/aave-dao/aave-proposals-v3/blob/14c2b72ca80624a1207e80985c95973032012bab/src/20261130_Multi_CAPOSnapshotRatioUpdateAcrossAaveV3/AaveV3Monad_CAPOSnapshotRatioUpdateAcrossAaveV3_20261130.t.sol)\n- Snapshot: Direct-to-AIP\n- [Discussion](https://governance.aave.com/t/direct-to-aip-capo-snapshotratio-update-across-aave-v3-november-2026/25837)\n\n## Copyright\n\nCopyright and related rights waived via [CC0](https://creativecommons.org/publicdomain/zero/1.0/).\n",
+    "title": "CAPO SnapshotRatio Update Across Aave V3: November 2026",
+    "author": "LlamaRisk (implemented by Aave Labs)",
+    "discussions": "https://governance.aave.com/t/direct-to-aip-capo-snapshotratio-update-across-aave-v3-november-2026/25837",
+    "originalIpfsHash": "0x9db5bf3c2d83c8a2a9d08c47d05616e8d6564e8247e1ce08bdb7c550f2e31389"
+  },
+  "proposal": {
+    "id": 550,
+    "votingDuration": 259200,
+    "creationTime": 1796294927,
+    "accessLevel": 1,
+    "state": 1,
+    "queuingTime": 0,
+    "ipfsHash": "0x9db5bf3c2d83c8a2a9d08c47d05616e8d6564e8247e1ce08bdb7c550f2e31389",
+    "initialPayloads": [
+      {
+        "id": 509,
+        "chainId": 1,
+        "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+      },
+      {
+        "id": 155,
+        "chainId": 137,
+        "payloadsController": "0x401B5D0294E23637c18fcc38b1Bca814CDa2637C"
+      },
+      {
+        "id": 138,
+        "chainId": 43114,
+        "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+      },
+      {
+        "id": 103,
+        "chainId": 10,
+        "payloadsController": "0x0E1a3Af1f9cC76A62eD31eDedca291E63632e7c4"
+      },
+      {
+        "id": 147,
+        "chainId": 42161,
+        "payloadsController": "0x89644CA1bB8064760312AE4F03ea41b05dA3637C"
+      },
+      {
+        "id": 128,
+        "chainId": 8453,
+        "payloadsController": "0x2DC219E716793fb4b21548C0f009Ba3Af753ab01"
+      },
+      {
+        "id": 91,
+        "chainId": 100,
+        "payloadsController": "0x9A1F491B86D09fC1484b5fab10041B189B60756b"
+      },
+      {
+        "id": 36,
+        "chainId": 59144,
+        "payloadsController": "0x3BcE23a1363728091bc57A58a226CF2940C2e074"
+      },
+      {
+        "id": 45,
+        "chainId": 9745,
+        "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
+      },
+      {
+        "id": 17,
+        "chainId": 5000,
+        "payloadsController": "0xF089f77173A3009A98c45f49D547BF714A7B1e01"
+      },
+      {
+        "id": 14,
+        "chainId": 4326,
+        "payloadsController": "0x80e11cB895a23C901a990239E5534054C66476B5"
+      },
+      {
+        "id": 13,
+        "chainId": 143,
+        "payloadsController": "0x442CA936e5E6Db875357d0A16481145c96dd9a82"
+      }
+    ],
+    "snapshotBlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "creator": "0x66a28531E6f390A8CD44aB0C57a0F1aeb7E673FF",
+    "canceledAt": 0,
+    "votingActivationTime": 0,
+    "votingChainId": 43114,
+    "votingMachineData": {
+      "id": 550,
+      "forVotes": "0",
+      "againstVotes": "0",
+      "startTime": 0,
+      "endTime": 0,
+      "votingClosedAndSentBlockNumber": 0,
+      "votingClosedAndSentTimestamp": 0,
+      "l1BlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "strategy": "0x6771B74568181f6042C9e5CFF98f62e7Ce40482e",
+      "sentToGovernance": false,
+      "createdBlock": 0,
+      "votedInfo": {
+        "support": false,
+        "votingPower": "0"
+      },
+      "votingAssets": [
+        "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9",
+        "0x4da27a545c0c5B758a6BA100e3a049001de870f5",
+        "0xA700b4eB416Be35b2911fd5Dee80678ff64fF6C9"
+      ],
+      "hasRequiredRoots": false
+    },
+    "isFinished": false,
+    "lastUpdatedTimestamp": 1796300382,
+    "cancellationFee": 50000000000000000
+  }
+}

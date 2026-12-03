@@ -79908,5 +79908,29 @@
     ],
     "transactionHash": "0x7ca571f171226e0addb76335284044da9ecf301a81f5b75ff87e5300c38e6ff1",
     "transactionIndex": 84
+  },
+  {
+    "eventName": "ProposalCreated",
+    "args": {
+      "proposalId": "550",
+      "creator": "0x66a28531E6f390A8CD44aB0C57a0F1aeb7E673FF",
+      "accessLevel": 1,
+      "ipfsHash": "0x9db5bf3c2d83c8a2a9d08c47d05616e8d6564e8247e1ce08bdb7c550f2e31389"
+    },
+    "address": "0x9aee0b04504cef83a65ac3f0e838d0593bcb2bc7",
+    "topics": [
+      "0xcc914becfa276bbc067049bf8db2d34ebbdc1bafa851e4d4936aaed376c08dbe",
+      "0x0000000000000000000000000000000000000000000000000000000000000226",
+      "0x00000000000000000000000066a28531e6f390a8cd44ab0c57a0f1aeb7e673ff",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x9db5bf3c2d83c8a2a9d08c47d05616e8d6564e8247e1ce08bdb7c550f2e31389",
+    "blockHash": "0xd5c25929bea5a27432039d59974d8d78435ca9f91dad71b02851f35de10ff0bc",
+    "blockNumber": "26549116",
+    "blockTimestamp": "1796294927",
+    "transactionHash": "0x83127dbd6febd0e7b1125dd6001b37113367d1691cc1dfe22582f1640b1618f0",
+    "transactionIndex": 137,
+    "logIndex": 141,
+    "removed": false
   }
 ]
