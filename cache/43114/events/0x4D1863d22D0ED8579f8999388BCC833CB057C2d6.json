@@ -164940,5 +164940,53 @@
     "logIndex": 18,
     "removed": false,
     "blockTimestamp": null
+  },
+  {
+    "eventName": "VoteEmitted",
+    "args": {
+      "proposalId": "547",
+      "voter": "0xB933AEe47C438f22DE0747D57fc239FE37878Dd1",
+      "support": true,
+      "votingPower": "53728455104670000000000"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x0c611e7b6ae0de26f4772260e1bbdb5f58cbb7c275fe2de14671968d29add8d6",
+      "0x0000000000000000000000000000000000000000000000000000000000000223",
+      "0x000000000000000000000000b933aee47c438f22de0747d57fc239fe37878dd1",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000b60a01964245a78ac00",
+    "blockNumber": "102100161",
+    "transactionHash": "0x0d773f2758ee4cb21ba4ef095a7dcb8d2a324071df4eb834425731ee8c9bdd05",
+    "transactionIndex": 2,
+    "blockHash": "0x61f096f495f13a28732d23273b5250d323623701cd4bdf29354617a954c809e3",
+    "logIndex": 6,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "VoteEmitted",
+    "args": {
+      "proposalId": "548",
+      "voter": "0xB933AEe47C438f22DE0747D57fc239FE37878Dd1",
+      "support": true,
+      "votingPower": "53728455104670000000000"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x0c611e7b6ae0de26f4772260e1bbdb5f58cbb7c275fe2de14671968d29add8d6",
+      "0x0000000000000000000000000000000000000000000000000000000000000224",
+      "0x000000000000000000000000b933aee47c438f22de0747d57fc239fe37878dd1",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000b60a01964245a78ac00",
+    "blockNumber": "102100177",
+    "transactionHash": "0x22a05afcbc95094e13d89d7accbb2dac5ea53fcfb7b89a74dec6af2271d16855",
+    "transactionIndex": 2,
+    "blockHash": "0x72a89b951b4d68fbb032a316e87575c17458085b6683e44614288070f3679ec0",
+    "logIndex": 7,
+    "removed": false,
+    "blockTimestamp": null
   }
 ]
