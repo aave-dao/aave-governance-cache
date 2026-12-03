@@ -79932,5 +79932,27 @@
     "transactionIndex": 137,
     "logIndex": 141,
     "removed": false
+  },
+  {
+    "eventName": "VotingActivated",
+    "args": {
+      "proposalId": "549",
+      "snapshotBlockHash": "0x6905a8207a04b451e2d1277c04907b6e32d29542411918a73c6564f310714559",
+      "votingDuration": 259200
+    },
+    "address": "0x9aee0b04504cef83a65ac3f0e838d0593bcb2bc7",
+    "blockHash": "0xacd336e016d16aa871a7eda7d037fdbce4f7ed9b6f511da071fda75c74598937",
+    "blockNumber": "26551480",
+    "blockTimestamp": "1796323343",
+    "data": "0x000000000000000000000000000000000000000000000000000000000003f480",
+    "logIndex": 340,
+    "removed": false,
+    "topics": [
+      "0x45f1db29750f423920a6edede3a80ea19ceb9de3eabc072078eb539ca348dca0",
+      "0x0000000000000000000000000000000000000000000000000000000000000225",
+      "0x6905a8207a04b451e2d1277c04907b6e32d29542411918a73c6564f310714559"
+    ],
+    "transactionHash": "0x6d5c4eccaf5689274dbb48ac6a0256cba26671267d57db14bf8deeccd0db4b47",
+    "transactionIndex": 316
   }
 ]

@@ -24,5 +24,29 @@
       "chainId": 1,
       "hashLoading": false
     }
+  },
+  "549_2": {
+    "type": 2,
+    "title": "",
+    "timestamp": 1796323343,
+    "addresses": null,
+    "txInfo": {
+      "id": 549,
+      "hash": "0x6d5c4eccaf5689274dbb48ac6a0256cba26671267d57db14bf8deeccd0db4b47",
+      "chainId": 1,
+      "hashLoading": false
+    }
+  },
+  "549_3": {
+    "type": 3,
+    "title": "",
+    "timestamp": 1796324189,
+    "addresses": null,
+    "txInfo": {
+      "id": 549,
+      "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "chainId": 43114,
+      "hashLoading": false
+    }
   }
 }

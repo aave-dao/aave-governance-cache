@@ -2,6 +2,16 @@
   "votes": [
     {
       "proposalId": 548,
+      "address": "0xc80a5430D22e8f96B9fBf0d4d0925Bc9E60daa1c",
+      "support": true,
+      "votingPower": 76.9072500085202,
+      "transactionHash": "0xd5b543619da15100350f1f15a606fac8b64285f0f0c190b141878f7ade0e982c",
+      "blockNumber": 102121895,
+      "chainId": 43114,
+      "ensName": "uraniumape.eth"
+    },
+    {
+      "proposalId": 548,
       "address": "0xB933AEe47C438f22DE0747D57fc239FE37878Dd1",
       "support": true,
       "votingPower": 53728.45510467,
