@@ -165083,5 +165083,76 @@
     "logIndex": 0,
     "removed": false,
     "blockTimestamp": null
+  },
+  {
+    "eventName": "ProposalVoteStarted",
+    "args": {
+      "proposalId": "550",
+      "l1BlockHash": "0xd908578501f90220c0e69e6bfe8d0007eef3b3eeeb6d498cad508b5a19d863b9",
+      "startTime": "1796381549",
+      "endTime": "1796640749"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x4a35ebd1b3d3106a86d022fa35dfeaefd17695e3c7cd99d39841db619106ade2",
+      "0x0000000000000000000000000000000000000000000000000000000000000226",
+      "0xd908578501f90220c0e69e6bfe8d0007eef3b3eeeb6d498cad508b5a19d863b9"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000006b129b6d000000000000000000000000000000000000000000000000000000006b168fed",
+    "blockNumber": "102178792",
+    "transactionHash": "0x065a5bf5c397615252c6fab36651d571ed57b188a618e63ce58e36f9b6e24083",
+    "transactionIndex": 0,
+    "blockHash": "0xecc713c89bb9b23efddbab5049e26c28fb98b6f3259ca693e5d37a3104703f42",
+    "logIndex": 1,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "ProposalVoteConfigurationBridged",
+    "args": {
+      "proposalId": "550",
+      "blockHash": "0xd908578501f90220c0e69e6bfe8d0007eef3b3eeeb6d498cad508b5a19d863b9",
+      "voteCreated": true,
+      "votingDuration": 259200
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0xb97f85602e54244368524a04b5db9a67dbbbfa909eace9334c79b7c0c1d255e5",
+      "0x0000000000000000000000000000000000000000000000000000000000000226",
+      "0xd908578501f90220c0e69e6bfe8d0007eef3b3eeeb6d498cad508b5a19d863b9",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000000003f480",
+    "blockNumber": "102178792",
+    "transactionHash": "0x065a5bf5c397615252c6fab36651d571ed57b188a618e63ce58e36f9b6e24083",
+    "transactionIndex": 0,
+    "blockHash": "0xecc713c89bb9b23efddbab5049e26c28fb98b6f3259ca693e5d37a3104703f42",
+    "logIndex": 2,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "VoteEmitted",
+    "args": {
+      "proposalId": "550",
+      "voter": "0xE59d1AeC03c1453f7E251985344B1e068A7dc9f7",
+      "support": true,
+      "votingPower": "11819140089260000000000"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x0c611e7b6ae0de26f4772260e1bbdb5f58cbb7c275fe2de14671968d29add8d6",
+      "0x0000000000000000000000000000000000000000000000000000000000000226",
+      "0x000000000000000000000000e59d1aec03c1453f7e251985344b1e068a7dc9f7",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000280b784aab1a8f1b800",
+    "blockNumber": "102181679",
+    "transactionHash": "0xb203b6660b51be8a88939c5d37035cba79ce59540f8401557f2425cbdaaf89b3",
+    "transactionIndex": 1,
+    "blockHash": "0xb0a6c841fd1264ff7770826c10d792e234b518d9d07e3283f2a24ab8de504f44",
+    "logIndex": 1,
+    "removed": false,
+    "blockTimestamp": null
   }
 ]
