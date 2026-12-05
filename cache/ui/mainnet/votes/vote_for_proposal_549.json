@@ -2,6 +2,36 @@
   "votes": [
     {
       "proposalId": 549,
+      "address": "0x4CA6B5aD4489d95adCD7032Ec57CA3C103FB7f10",
+      "support": true,
+      "votingPower": 0.10967920569004463,
+      "transactionHash": "0x44e655abddb77a7f3c9b87a1774dd3891a87977bf289e587ec77fd098e3d3013",
+      "blockNumber": 102249447,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 549,
+      "address": "0x3E51A14e55f55E6dbDAFe8C1EddE9cf3Bb020586",
+      "support": true,
+      "votingPower": 0.12698916680621358,
+      "transactionHash": "0xd49f6f6917f631e74553f6b64817725cb8115059014dbc45d70f6f452e06aa64",
+      "blockNumber": 102249286,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 549,
+      "address": "0x6c2E47aCA7F7E23F3cE8f1606CFaa157b5583C04",
+      "support": true,
+      "votingPower": 0.3588667215376069,
+      "transactionHash": "0xe9500f3ea9423aa23a3635f4843a53755ea55697e023df9fd0350860ffc354a4",
+      "blockNumber": 102248991,
+      "chainId": 43114,
+      "ensName": "manmanwuxian.eth"
+    },
+    {
+      "proposalId": 549,
       "address": "0x3320756d61303284B8012A660Ee185C58EDd3BB7",
       "support": true,
       "votingPower": 107243.98459054,
