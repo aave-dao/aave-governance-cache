@@ -2,6 +2,66 @@
   "votes": [
     {
       "proposalId": 549,
+      "address": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+      "support": true,
+      "votingPower": 91998.75118976,
+      "transactionHash": "0xada6caf95bb332265eb3c1c29f8a7f2939aafb8a87643f03fe4b600478243060",
+      "blockNumber": 102394842,
+      "chainId": 43114,
+      "ensName": "tokenlogic.eth"
+    },
+    {
+      "proposalId": 549,
+      "address": "0x8b37a5Af68D315cf5A64097D96621F64b5502a22",
+      "support": true,
+      "votingPower": 76510.82945753,
+      "transactionHash": "0x39d8f788c25cec895d8f2f544c0d3cb07a326b05f1a451e20ebe02e8c05ea1bf",
+      "blockNumber": 102393821,
+      "chainId": 43114,
+      "ensName": "aretagov.eth"
+    },
+    {
+      "proposalId": 549,
+      "address": "0x266ecCe1033a3B6189f215b619FcA00558599Cc0",
+      "support": true,
+      "votingPower": 0.10673530445520084,
+      "transactionHash": "0x5d161859239823d58cb09e5d8ae4eb894a6c5b64c4262d23755eb0e001450e13",
+      "blockNumber": 102385371,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 549,
+      "address": "0xd10F1A1C8e7a59733Ed7b1B55753E34E139D608C",
+      "support": true,
+      "votingPower": 0.10363944555,
+      "transactionHash": "0x6bd3b6b7c9fbf19363be0122dddd19475af68f4b1913e05d12ca2f23b55d4920",
+      "blockNumber": 102385280,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 549,
+      "address": "0x288AA428A8520E495f445E6931C582789c35BD4C",
+      "support": true,
+      "votingPower": 0.10827383141329697,
+      "transactionHash": "0x651492c62f976a7716907d232fc4c443256375382a01912c29a016f092d76c3b",
+      "blockNumber": 102385133,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 549,
+      "address": "0xEb5F9f3CbD64a8658F8C5f7946d81Ff316FB0794",
+      "support": true,
+      "votingPower": 0.2020442848866889,
+      "transactionHash": "0xa7a5ef5dc8bc773b735b2cbfd09bbb1d5a78ac5810b2a1eb6802c61e4e12e935",
+      "blockNumber": 102384933,
+      "chainId": 43114,
+      "ensName": "zhouxinchi.eth"
+    },
+    {
+      "proposalId": 549,
       "address": "0xC0d6C3AB0794D3e4C9025aDD68c777Eb8cc8b802",
       "support": true,
       "votingPower": 20185.0000024284,
