@@ -120,5 +120,17 @@
       "chainId": 42161,
       "hashLoading": false
     }
+  },
+  "549_10_146_42161": {
+    "type": 10,
+    "title": "",
+    "timestamp": 1796670577,
+    "addresses": null,
+    "txInfo": {
+      "id": 146,
+      "hash": "0x4a4c5c77eec245bb48d8ba2329d97dda1196a1793c5946b1be2a176e0a0f6909",
+      "chainId": 42161,
+      "hashLoading": false
+    }
   }
 }
