@@ -19330,18 +19330,18 @@
     "isFinished": false
   },
   "550": {
-    "state": 2,
+    "state": 4,
     "accessLevel": 1,
     "creationTime": 1796294927,
     "votingDuration": 259200,
     "votingActivationTime": 1796381351,
-    "queuingTime": 0,
+    "queuingTime": 1796640803,
     "cancelTimestamp": 0,
     "creator": "0x66a28531E6f390A8CD44aB0C57a0F1aeb7E673FF",
     "votingPortal": "0x9Ded9406f088C10621BE628EEFf40c1DF396c172",
     "snapshotBlockHash": "0xd908578501f90220c0e69e6bfe8d0007eef3b3eeeb6d498cad508b5a19d863b9",
     "ipfsHash": "0x9db5bf3c2d83c8a2a9d08c47d05616e8d6564e8247e1ce08bdb7c550f2e31389",
-    "forVotes": "0",
+    "forVotes": "386591855962476455627280",
     "againstVotes": "0",
     "cancellationFee": "50000000000000000",
     "payloads": [
