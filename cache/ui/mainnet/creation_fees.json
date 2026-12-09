@@ -3261,49 +3261,49 @@
         "proposalId": 512,
         "proposalStatus": 4,
         "ipfsHash": "0xd5576176d6058da221ef47e5e4900af23212c2d5d5f032c8393a722bb0ddba3d",
-        "status": 1,
+        "status": 2,
         "title": "July 2026 Funding Update"
       },
       "513": {
         "proposalId": 513,
         "proposalStatus": 4,
         "ipfsHash": "0x8490d22bb1d57bcd96f3721d66065a96a83897787899434739920f2430af26be",
-        "status": 1,
+        "status": 2,
         "title": "Asset Listing - Pendle PT-AUSD Monad"
       },
       "514": {
         "proposalId": 514,
         "proposalStatus": 4,
         "ipfsHash": "0x6fd439e9ce06467c6bb6bdfcd5a86a0415e26abf73249584c8c8f24d262ea87f",
-        "status": 1,
+        "status": 2,
         "title": "Asset Listing - Pendle PT-USDG X Layer"
       },
       "517": {
         "proposalId": 517,
         "proposalStatus": 4,
         "ipfsHash": "0x226bf72d14f1acb1251b95c3c5b15d94e5f6b4c1336bff0d871836e70ae88685",
-        "status": 1,
+        "status": 2,
         "title": "Add X Layer Loop Tool & Margin Trading to FlashBorrowers"
       },
       "518": {
         "proposalId": 518,
         "proposalStatus": 4,
         "ipfsHash": "0x60b6cfc9ec530c500b8d7fe7fa17eabece4d55c0f9a0d1a7f237e5c4b2b1b820",
-        "status": 1,
+        "status": 2,
         "title": "USDC GSM Arbitrum"
       },
       "519": {
         "proposalId": 519,
         "proposalStatus": 4,
         "ipfsHash": "0xb16d302bbe306f1c09979d2eeb161e71cdd551ebddcc97ee98c0b7795db178bb",
-        "status": 1,
+        "status": 2,
         "title": "Onboard USDC to Aave V3 X Layer"
       },
       "522": {
         "proposalId": 522,
         "proposalStatus": 4,
         "ipfsHash": "0x397bc6c7a23760503531f9b6370c8c7d66f06e2e814c5a3378c8c8738c6bb3a0",
-        "status": 1,
+        "status": 2,
         "title": "Safety Module August 2026 - Allowance Update"
       },
       "525": {
@@ -3331,14 +3331,14 @@
         "proposalId": 531,
         "proposalStatus": 4,
         "ipfsHash": "0x5c1edfc535f9b8f079a4233be60f104eae9f82dbe6f1b9094669422847498fa4",
-        "status": 1,
+        "status": 2,
         "title": "Asset Listing - Pendle PT-USDG-25FEB2027 X Layer"
       },
       "533": {
         "proposalId": 533,
         "proposalStatus": 4,
         "ipfsHash": "0x7a1f2af0839058009245d2d8c1346427202dc40d0497b05d8e1d077fd2446ec3",
-        "status": 1,
+        "status": 2,
         "title": "Onboard USDe to Aave V3 X Layer"
       },
       "546": {
@@ -3352,15 +3352,22 @@
         "proposalId": 547,
         "proposalStatus": 4,
         "ipfsHash": "0x5c1df3bd468357e59364c59448e1c0f629208200ec2dc0fe553d225ebfa3aa7b",
-        "status": 1,
+        "status": 2,
         "title": "Permissioned GSM: USAT on Aave V4 Avalanche"
       },
       "548": {
         "proposalId": 548,
         "proposalStatus": 4,
         "ipfsHash": "0x0bfe49a681d4b7d85522fe50e74db009cedb978eb18fe17e88f7b91464f37fb3",
-        "status": 1,
+        "status": 2,
         "title": "Umbrella Reward Renewal and Parameter Update on Aave V3 Core"
+      },
+      "551": {
+        "proposalId": 551,
+        "proposalStatus": 0,
+        "ipfsHash": "0xf6ca0fe872698145ac5e478f38ff91a3ae95e323c36779f2fcc160e64a95a949",
+        "status": 0,
+        "title": "Aave Institutional - GHO Direct Facilitator"
       }
     },
     "0x66a28531E6f390A8CD44aB0C57a0F1aeb7E673FF": {
