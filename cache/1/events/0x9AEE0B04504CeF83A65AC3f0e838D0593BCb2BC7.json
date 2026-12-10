@@ -80862,5 +80862,27 @@
     ],
     "transactionHash": "0x1d7cbf29aa40f9d79ec7a0ea2d451c12cc1a720ac2be1f6ab257284cb46e560b",
     "transactionIndex": 127
+  },
+  {
+    "eventName": "VotingActivated",
+    "args": {
+      "proposalId": "551",
+      "snapshotBlockHash": "0x2329ec50a7db80ba7e4007be3b31ca1c8bbf0a6d63f7e91a332c7c014fcd1252",
+      "votingDuration": 259200
+    },
+    "address": "0x9aee0b04504cef83a65ac3f0e838d0593bcb2bc7",
+    "blockHash": "0xb741d5e9802b3a0338abae055ee9bef958aed41e305cb83a3904bd53efea1983",
+    "blockNumber": "26599807",
+    "blockTimestamp": "1796905823",
+    "data": "0x000000000000000000000000000000000000000000000000000000000003f480",
+    "logIndex": 1327,
+    "removed": false,
+    "topics": [
+      "0x45f1db29750f423920a6edede3a80ea19ceb9de3eabc072078eb539ca348dca0",
+      "0x0000000000000000000000000000000000000000000000000000000000000227",
+      "0x2329ec50a7db80ba7e4007be3b31ca1c8bbf0a6d63f7e91a332c7c014fcd1252"
+    ],
+    "transactionHash": "0xa450199cc7dd8eeae8b3e7043faeecc6186e8f8368110b0f5393dbf8b78344e1",
+    "transactionIndex": 585
   }
 ]
