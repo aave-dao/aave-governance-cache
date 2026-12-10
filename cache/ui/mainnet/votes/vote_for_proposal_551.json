@@ -2,6 +2,26 @@
   "votes": [
     {
       "proposalId": 551,
+      "address": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+      "support": true,
+      "votingPower": 91903.75006725,
+      "transactionHash": "0x57d0da08add1bb7d2c32a60b5a490c3d643ba5a80e9aa3230a3acfac114bc1b5",
+      "blockNumber": 102786714,
+      "chainId": 43114,
+      "ensName": "tokenlogic.eth"
+    },
+    {
+      "proposalId": 551,
+      "address": "0x8b37a5Af68D315cf5A64097D96621F64b5502a22",
+      "support": true,
+      "votingPower": 76510.82945753,
+      "transactionHash": "0x7396861fea0ea6534f79c46abdcc1d07d57906d247d2e4554372d75a79d852cd",
+      "blockNumber": 102786579,
+      "chainId": 43114,
+      "ensName": "aretagov.eth"
+    },
+    {
+      "proposalId": 551,
       "address": "0x0485012B20Fd84102F75379755d4d6cf7642a6c6",
       "support": true,
       "votingPower": 10.017558590214163,
