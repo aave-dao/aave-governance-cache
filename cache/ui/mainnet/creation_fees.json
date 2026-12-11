@@ -3865,15 +3865,29 @@
         "proposalId": 549,
         "proposalStatus": 4,
         "ipfsHash": "0xc321bf30302b3e374d06c02ea8f818e815c0d8b5f9b6437784bc78409e49b7a4",
-        "status": 1,
+        "status": 2,
         "title": "Caps Rate Limiter Activation"
       },
       "550": {
         "proposalId": 550,
         "proposalStatus": 4,
         "ipfsHash": "0x9db5bf3c2d83c8a2a9d08c47d05616e8d6564e8247e1ce08bdb7c550f2e31389",
-        "status": 1,
+        "status": 2,
         "title": "CAPO SnapshotRatio Update Across Aave V3: November 2026"
+      },
+      "552": {
+        "proposalId": 552,
+        "proposalStatus": 0,
+        "ipfsHash": "0xe70f0c1c51df0e51b5a6a5340e5a2f88e24259c63d80381fac723b0ffa16da99",
+        "status": 0,
+        "title": "Onboard USAT to Aave V3 Core Instance and Aave V4 Core Hub on Ethereum"
+      },
+      "553": {
+        "proposalId": 553,
+        "proposalStatus": 0,
+        "ipfsHash": "0x7912ebb7644bab64bd4bce005b9b728697c898c5409bcfa2ae1c1f6728c9d7f9",
+        "status": 0,
+        "title": "Whitelist DeFi Saver as Flash Borrowers on Aave V3"
       }
     }
   }

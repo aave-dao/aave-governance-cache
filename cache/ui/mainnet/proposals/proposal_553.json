@@ -1,0 +1,264 @@
+{
+  "payloads": [
+    {
+      "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796987723,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1800011723,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0xD32f6153190fb80909d394b912eFC0aA834317b4",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 514,
+      "chainId": 1,
+      "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+    },
+    {
+      "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796987659,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1800011659,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x4547dd5A4BD33Ca53c10286C67Ed01005DEE5B30",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 139,
+      "chainId": 43114,
+      "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+    },
+    {
+      "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796987651,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1800011651,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x688B4d705081a70c6d1f62dD22Aad5D30eC06c4B",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 104,
+      "chainId": 10,
+      "payloadsController": "0x0E1a3Af1f9cC76A62eD31eDedca291E63632e7c4"
+    },
+    {
+      "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796987700,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1800011700,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x89bD2B75F09Db1CB6d905694c41eBD6e3EC16C41",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 148,
+      "chainId": 42161,
+      "payloadsController": "0x89644CA1bB8064760312AE4F03ea41b05dA3637C"
+    },
+    {
+      "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796987717,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1800011717,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x8E105D88C51be2177841AeeB19223263E8438d83",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 129,
+      "chainId": 8453,
+      "payloadsController": "0x2DC219E716793fb4b21548C0f009Ba3Af753ab01"
+    },
+    {
+      "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796987787,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1800011787,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x2366F65D3951A7dBb1C8C8e47b2DC0329341d565",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 37,
+      "chainId": 59144,
+      "payloadsController": "0x3BcE23a1363728091bc57A58a226CF2940C2e074"
+    },
+    {
+      "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
+      "maximumAccessLevelRequired": 1,
+      "state": 1,
+      "createdAt": 1796987830,
+      "queuedAt": 0,
+      "executedAt": 0,
+      "cancelledAt": 0,
+      "expirationTime": 1800011830,
+      "delay": 86400,
+      "gracePeriod": 604800,
+      "actions": [
+        {
+          "target": "0x18cD12b74501B3015373de22c6b58c75Fa126314",
+          "withDelegateCall": true,
+          "accessLevel": 1,
+          "value": "0",
+          "signature": "execute()",
+          "callData": "0x"
+        }
+      ],
+      "id": 46,
+      "chainId": 9745,
+      "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
+    }
+  ],
+  "ipfs": {
+    "ipfsHash": "QmWVGmsyJrx7GZj8YEvbq43dzW4wfDzzsiGXMDF6Fy6JQQ",
+    "description": "\n## Simple Summary\n\nThis proposal seeks to register the DeFi Saver `FLAction` contracts as approved flash borrowers on seven Aave V3 instances, enabling them to access flash liquidity with zero flash loan fees. The previously approved DeFi Saver contracts would be removed from the approved flash borrowers on Ethereum, Arbitrum, and Optimism. This reduces costs for users managing Aave positions through DeFi Saver, and for users migrating positions from Aave V3 to Aave V4.\n\n## Motivation\n\nAave Labs is introducing V3 to V4 migration through supported Aave interfaces and aims to remove flash loan fees for users during migration. The initial version of migration relies on the smart contracts developed and used by DeFi Saver, which currently incur the flash loan fee.\n\nDeFi Saver is an application that allows users to manage and take leveraged positions on Aave, among other protocols. Its position management flows, such as migration and opening and adjusting leverage, rely on flash liquidity. When a flow requires a flash loan, the flash loan premium is embedded directly in execution, which increases the cost of opening and adjusting positions on Aave.\n\nThe Aave DAO has previously approved DeFi Saver as a flash borrower on Aave V3 Ethereum, Arbitrum, and Optimism ([ARFC](https://governance.aave.com/t/arfc-add-defi-saver-to-flashborrowers-on-aave-v3/12410)). This proposal covers the current DeFi Saver `FLAction` contracts across the Aave V3 instances listed below, and replaces the previously approved contracts on those three instances. Whitelisting them would allow DeFi Saver routes that rely on flash liquidity to execute without a flash loan fee, improving pricing for users of these flows on Aave V3, including migration of positions to Aave V4.\n\n## Specification\n\nThe Aave DAO would authorize the registration of the DeFi Saver `FLAction` contracts as approved flash borrowers through the `ACLManager.addFlashBorrower` function on the applicable Aave V3 deployments, and the removal of the previously approved DeFi Saver contracts through the `ACLManager.removeFlashBorrower` function on Ethereum Core, Arbitrum, and Optimism.\n\nOnce registered, these contracts would be exempt from flash loan fees when using flash liquidity through the approved path.\n\n**Aave V3 instances included in scope**\n\nThe payload would register the following contracts as approved flash borrowers on the following Aave V3 instances:\n\n| Market        | `FLAction`                                                                                                                       |\n| ------------- | -------------------------------------------------------------------------------------------------------------------------------- |\n| Ethereum Core | [0x9cA3983b3bD35609B78686BEDe00f70058f3aF0b](https://etherscan.io/address/0x9cA3983b3bD35609B78686BEDe00f70058f3aF0b)            |\n| Arbitrum      | [0xC3841d482C85910082295C51D425b674Ff2FFC7A](https://arbiscan.io/address/0xC3841d482C85910082295C51D425b674Ff2FFC7A)             |\n| Base          | [0x11f6eD2d31f531eeb82400b8215a13B6dF040D56](https://basescan.org/address/0x11f6eD2d31f531eeb82400b8215a13B6dF040D56)            |\n| Optimism      | [0x14762eEE465a0A4649D5744106De68b59047cB40](https://optimistic.etherscan.io/address/0x14762eEE465a0A4649D5744106De68b59047cB40) |\n| Linea         | [0x8C6eC1A4869e2B307Ee1667e1c18D5776b61CCe3](https://lineascan.build/address/0x8C6eC1A4869e2B307Ee1667e1c18D5776b61CCe3)         |\n| Plasma        | [0x9d1D7A0dD5e82cCe9CC131eC0C807B0F543be70e](https://plasmascan.to/address/0x9d1D7A0dD5e82cCe9CC131eC0C807B0F543be70e)           |\n| Avalanche     | [0x04b080B4484d0c3bB1E6E568c717F0fC932a81cf](https://snowtrace.io/address/0x04b080B4484d0c3bB1E6E568c717F0fC932a81cf)            |\n\n**Previous DeFi Saver contracts to be removed**\n\nThe payload would remove the following contracts from the approved flash borrowers on the following Aave V3 instances:\n\n| Market        | Previous DeFi Saver contract                                                                                                     |\n| ------------- | -------------------------------------------------------------------------------------------------------------------------------- |\n| Ethereum Core | [0xd9D8e68717Ce24CCbf162868aaad7E38d81b05d1](https://etherscan.io/address/0xd9D8e68717Ce24CCbf162868aaad7E38d81b05d1)            |\n| Ethereum Core | [0x72915D41982DfCAf30b871290618E59C45Edba7F](https://etherscan.io/address/0x72915D41982DfCAf30b871290618E59C45Edba7F)            |\n| Arbitrum      | [0x219ac6dA971dE6d943cffD1BD62abde71525d382](https://arbiscan.io/address/0x219ac6dA971dE6d943cffD1BD62abde71525d382)             |\n| Arbitrum      | [0x1561EAF39c98d45C55C7dC605E627672F4406819](https://arbiscan.io/address/0x1561EAF39c98d45C55C7dC605E627672F4406819)             |\n| Optimism      | [0xfbcF23D2BeF8A2C491cfa4dD409D8dF12d431c85](https://optimistic.etherscan.io/address/0xfbcF23D2BeF8A2C491cfa4dD409D8dF12d431c85) |\n| Optimism      | [0xE668197A175E7A2143222a028470c6ABBBD183F6](https://optimistic.etherscan.io/address/0xE668197A175E7A2143222a028470c6ABBBD183F6) |\n\n**Payload actions**\n\nFor each Aave V3 instance listed in the `FLAction` table, the governance payload would execute `ACLManager.addFlashBorrower` for the address listed in its row. For each Aave V3 instance listed in the previous contracts table, it would execute `ACLManager.removeFlashBorrower` once for every address listed against it.\n\n## Disclaimer\n\nAave Labs is presenting this proposal as a service provider to the Aave DAO, as part of its approved scope of work in support of DAO operations. Aave Labs has no direct financial relationship with DeFi Saver and has not received compensation in connection with this proposal.\n\n## References\n\n- Implementation: [AaveV3Ethereum](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Ethereum_WhitelistDeFiSaverFlashBorrowers_20261209.sol), [AaveV3Avalanche](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Avalanche_WhitelistDeFiSaverFlashBorrowers_20261209.sol), [AaveV3Optimism](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Optimism_WhitelistDeFiSaverFlashBorrowers_20261209.sol), [AaveV3Arbitrum](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Arbitrum_WhitelistDeFiSaverFlashBorrowers_20261209.sol), [AaveV3Base](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Base_WhitelistDeFiSaverFlashBorrowers_20261209.sol), [AaveV3Linea](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Linea_WhitelistDeFiSaverFlashBorrowers_20261209.sol), [AaveV3Plasma](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Plasma_WhitelistDeFiSaverFlashBorrowers_20261209.sol)\n- Tests: [AaveV3Ethereum](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Ethereum_WhitelistDeFiSaverFlashBorrowers_20261209.t.sol), [AaveV3Avalanche](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Avalanche_WhitelistDeFiSaverFlashBorrowers_20261209.t.sol), [AaveV3Optimism](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Optimism_WhitelistDeFiSaverFlashBorrowers_20261209.t.sol), [AaveV3Arbitrum](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Arbitrum_WhitelistDeFiSaverFlashBorrowers_20261209.t.sol), [AaveV3Base](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Base_WhitelistDeFiSaverFlashBorrowers_20261209.t.sol), [AaveV3Linea](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Linea_WhitelistDeFiSaverFlashBorrowers_20261209.t.sol), [AaveV3Plasma](https://github.com/aave-dao/aave-proposals-v3/blob/85d43cb6098cedf2f1bbb9ba6f620b7c2ecd19d5/src/20261209_Multi_WhitelistDeFiSaverFlashBorrowers/AaveV3Plasma_WhitelistDeFiSaverFlashBorrowers_20261209.t.sol)\n- Snapshot: Direct-to-AIP\n- [Discussion](https://governance.aave.com/t/direct-to-aip-whitelist-defi-saver-as-flash-borrowers-on-aave-v3/26693)\n\n## Copyright\n\nCopyright and related rights waived via [CC0](https://creativecommons.org/publicdomain/zero/1.0/).\n",
+    "title": "Whitelist DeFi Saver as Flash Borrowers on Aave V3",
+    "author": "Aave Labs",
+    "discussions": "https://governance.aave.com/t/direct-to-aip-whitelist-defi-saver-as-flash-borrowers-on-aave-v3/26693",
+    "originalIpfsHash": "0x7912ebb7644bab64bd4bce005b9b728697c898c5409bcfa2ae1c1f6728c9d7f9"
+  },
+  "proposal": {
+    "id": 553,
+    "votingDuration": 259200,
+    "creationTime": 1796988923,
+    "accessLevel": 1,
+    "state": 1,
+    "queuingTime": 0,
+    "ipfsHash": "0x7912ebb7644bab64bd4bce005b9b728697c898c5409bcfa2ae1c1f6728c9d7f9",
+    "initialPayloads": [
+      {
+        "id": 514,
+        "chainId": 1,
+        "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+      },
+      {
+        "id": 139,
+        "chainId": 43114,
+        "payloadsController": "0x1140CB7CAfAcC745771C2Ea31e7B5C653c5d0B80"
+      },
+      {
+        "id": 104,
+        "chainId": 10,
+        "payloadsController": "0x0E1a3Af1f9cC76A62eD31eDedca291E63632e7c4"
+      },
+      {
+        "id": 148,
+        "chainId": 42161,
+        "payloadsController": "0x89644CA1bB8064760312AE4F03ea41b05dA3637C"
+      },
+      {
+        "id": 129,
+        "chainId": 8453,
+        "payloadsController": "0x2DC219E716793fb4b21548C0f009Ba3Af753ab01"
+      },
+      {
+        "id": 37,
+        "chainId": 59144,
+        "payloadsController": "0x3BcE23a1363728091bc57A58a226CF2940C2e074"
+      },
+      {
+        "id": 46,
+        "chainId": 9745,
+        "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
+      }
+    ],
+    "snapshotBlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "creator": "0x66a28531E6f390A8CD44aB0C57a0F1aeb7E673FF",
+    "canceledAt": 0,
+    "votingActivationTime": 0,
+    "votingChainId": 43114,
+    "votingMachineData": {
+      "id": 553,
+      "forVotes": "0",
+      "againstVotes": "0",
+      "startTime": 0,
+      "endTime": 0,
+      "votingClosedAndSentBlockNumber": 0,
+      "votingClosedAndSentTimestamp": 0,
+      "l1BlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "strategy": "0x6771B74568181f6042C9e5CFF98f62e7Ce40482e",
+      "sentToGovernance": false,
+      "createdBlock": 0,
+      "votedInfo": {
+        "support": false,
+        "votingPower": "0"
+      },
+      "votingAssets": [
+        "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9",
+        "0x4da27a545c0c5B758a6BA100e3a049001de870f5",
+        "0xA700b4eB416Be35b2911fd5Dee80678ff64fF6C9"
+      ],
+      "hasRequiredRoots": false
+    },
+    "isFinished": false,
+    "lastUpdatedTimestamp": 1796991410,
+    "cancellationFee": 50000000000000000
+  }
+}
