@@ -3368,6 +3368,13 @@
         "ipfsHash": "0xf6ca0fe872698145ac5e478f38ff91a3ae95e323c36779f2fcc160e64a95a949",
         "status": 0,
         "title": "Aave Institutional - GHO Direct Facilitator"
+      },
+      "556": {
+        "proposalId": 556,
+        "proposalStatus": 0,
+        "ipfsHash": "0xb998d14ae2a7cfebe980706d99eaf7e8f2f14d7913d0c38f0f9b9895a85bc958",
+        "status": 0,
+        "title": "November 2026 Funding Update"
       }
     },
     "0x66a28531E6f390A8CD44aB0C57a0F1aeb7E673FF": {
@@ -3888,6 +3895,20 @@
         "ipfsHash": "0x7912ebb7644bab64bd4bce005b9b728697c898c5409bcfa2ae1c1f6728c9d7f9",
         "status": 0,
         "title": "Whitelist DeFi Saver as Flash Borrowers on Aave V3"
+      },
+      "554": {
+        "proposalId": 554,
+        "proposalStatus": 0,
+        "ipfsHash": "0x8687b427e5627b73feaa324384c4a85248dbff88046b05c8d308b8c33209d065",
+        "status": 0,
+        "title": "Collateral Factor Update for Coinbase Tokenized Equities on Base"
+      },
+      "555": {
+        "proposalId": 555,
+        "proposalStatus": 0,
+        "ipfsHash": "0xbf2097d25cac501cbff873502aed9da0acdc5eddcfdd3947281c346130b84bce",
+        "status": 0,
+        "title": "Expand Coinbase Tokenized Equities on Base"
       }
     }
   }
