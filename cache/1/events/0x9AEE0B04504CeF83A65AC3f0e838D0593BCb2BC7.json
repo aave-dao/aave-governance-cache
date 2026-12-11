@@ -81004,5 +81004,53 @@
     ],
     "transactionHash": "0xbecf554cfc4fdafcb87c3ef43f25131bbb11d14533dcbec20e71b2cc6accae68",
     "transactionIndex": 29
+  },
+  {
+    "eventName": "ProposalCreated",
+    "args": {
+      "proposalId": "557",
+      "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+      "accessLevel": 1,
+      "ipfsHash": "0xeeaf990395b19e2d52c018de2ffadab97819fc0d370ac82ba3bdd927abcf400c"
+    },
+    "address": "0x9aee0b04504cef83a65ac3f0e838d0593bcb2bc7",
+    "blockHash": "0xafec9c98edd6597556c3b57666b42021efeadc8dc930aa1318c61e468cd7f9bd",
+    "blockNumber": "26608780",
+    "blockTimestamp": "1797013835",
+    "data": "0xeeaf990395b19e2d52c018de2ffadab97819fc0d370ac82ba3bdd927abcf400c",
+    "logIndex": 72,
+    "removed": false,
+    "topics": [
+      "0xcc914becfa276bbc067049bf8db2d34ebbdc1bafa851e4d4936aaed376c08dbe",
+      "0x000000000000000000000000000000000000000000000000000000000000022d",
+      "0x0000000000000000000000002cc1ade245020fc5aae66ad443e1f66e01c54df1",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "transactionHash": "0xa16a9101b820ca5cc232a962ac192fb148fcb9cea349e75cc892aa298f08f26a",
+    "transactionIndex": 63
+  },
+  {
+    "eventName": "ProposalCreated",
+    "args": {
+      "proposalId": "558",
+      "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+      "accessLevel": 1,
+      "ipfsHash": "0xbda6895509855bc78ec814b5a1d35f8c212272d7e0a2f1ed28456206a65ba439"
+    },
+    "address": "0x9aee0b04504cef83a65ac3f0e838d0593bcb2bc7",
+    "blockHash": "0x083319a4f250af3167b04ed3c215e695547653ab77b0511302af88189621c9c8",
+    "blockNumber": "26608797",
+    "blockTimestamp": "1797014039",
+    "data": "0xbda6895509855bc78ec814b5a1d35f8c212272d7e0a2f1ed28456206a65ba439",
+    "logIndex": 103,
+    "removed": false,
+    "topics": [
+      "0xcc914becfa276bbc067049bf8db2d34ebbdc1bafa851e4d4936aaed376c08dbe",
+      "0x000000000000000000000000000000000000000000000000000000000000022e",
+      "0x0000000000000000000000002cc1ade245020fc5aae66ad443e1f66e01c54df1",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "transactionHash": "0x3175ce6b1a77b239147e6c4707e9a9410dfaf7a57969bedeab7b83ebee8da278",
+    "transactionIndex": 68
   }
 ]
