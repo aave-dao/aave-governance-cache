@@ -3898,14 +3898,14 @@
       },
       "552": {
         "proposalId": 552,
-        "proposalStatus": 0,
+        "proposalStatus": 1,
         "ipfsHash": "0xe70f0c1c51df0e51b5a6a5340e5a2f88e24259c63d80381fac723b0ffa16da99",
         "status": 0,
         "title": "Onboard USAT to Aave V3 Core Instance and Aave V4 Core Hub on Ethereum"
       },
       "553": {
         "proposalId": 553,
-        "proposalStatus": 0,
+        "proposalStatus": 1,
         "ipfsHash": "0x7912ebb7644bab64bd4bce005b9b728697c898c5409bcfa2ae1c1f6728c9d7f9",
         "status": 0,
         "title": "Whitelist DeFi Saver as Flash Borrowers on Aave V3"
