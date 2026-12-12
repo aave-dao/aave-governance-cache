@@ -81162,5 +81162,49 @@
     ],
     "transactionHash": "0x7fc5220d1b5cfea7bf33f0fc2e7f54f014e878db88baef33bf22b825d477a7cc",
     "transactionIndex": 76
+  },
+  {
+    "eventName": "VotingActivated",
+    "args": {
+      "proposalId": "557",
+      "snapshotBlockHash": "0x6e5eb3304e7fac98ba145bbcc6355c416b4b6275bc247d139a500b534385501a",
+      "votingDuration": 259200
+    },
+    "address": "0x9aee0b04504cef83a65ac3f0e838d0593bcb2bc7",
+    "blockHash": "0xa3233590c2aebca1c0d155efcae7dc80dd6df4e187560165733508ac547d1864",
+    "blockNumber": "26615966",
+    "blockTimestamp": "1797100271",
+    "data": "0x000000000000000000000000000000000000000000000000000000000003f480",
+    "logIndex": 111,
+    "removed": false,
+    "topics": [
+      "0x45f1db29750f423920a6edede3a80ea19ceb9de3eabc072078eb539ca348dca0",
+      "0x000000000000000000000000000000000000000000000000000000000000022d",
+      "0x6e5eb3304e7fac98ba145bbcc6355c416b4b6275bc247d139a500b534385501a"
+    ],
+    "transactionHash": "0xb357e686a05c78d19213483f05fef700426c83aad1d49268cce037fd9c64a678",
+    "transactionIndex": 119
+  },
+  {
+    "eventName": "VotingActivated",
+    "args": {
+      "proposalId": "558",
+      "snapshotBlockHash": "0xd8d393871d412b04de9cf78a6fff5a94e02651e747dfa4da19e0d630d46a9ded",
+      "votingDuration": 259200
+    },
+    "address": "0x9aee0b04504cef83a65ac3f0e838d0593bcb2bc7",
+    "blockHash": "0x59426124710df2193cc224f30cb3dbdfa170d04816dc668f1b94a6f8a609dac5",
+    "blockNumber": "26615982",
+    "blockTimestamp": "1797100463",
+    "data": "0x000000000000000000000000000000000000000000000000000000000003f480",
+    "logIndex": 313,
+    "removed": false,
+    "topics": [
+      "0x45f1db29750f423920a6edede3a80ea19ceb9de3eabc072078eb539ca348dca0",
+      "0x000000000000000000000000000000000000000000000000000000000000022e",
+      "0xd8d393871d412b04de9cf78a6fff5a94e02651e747dfa4da19e0d630d46a9ded"
+    ],
+    "transactionHash": "0xc196be4cbb0b79c806562c1f1325d0a23caeaa3c9c80f9ebb4385f0b828b75d5",
+    "transactionIndex": 111
   }
 ]
