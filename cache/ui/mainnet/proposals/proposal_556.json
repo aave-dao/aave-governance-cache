@@ -364,7 +364,7 @@
     "votingDuration": 259200,
     "creationTime": 1797009371,
     "accessLevel": 1,
-    "state": 1,
+    "state": 2,
     "queuingTime": 0,
     "ipfsHash": "0xb998d14ae2a7cfebe980706d99eaf7e8f2f14d7913d0c38f0f9b9895a85bc958",
     "initialPayloads": [
@@ -439,23 +439,23 @@
         "payloadsController": "0x3BcE23a1363728091bc57A58a226CF2940C2e074"
       }
     ],
-    "snapshotBlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "snapshotBlockHash": "0x42cc8abc62de707ac0474d0ea0df7e50d2da8d1a73feccde311df4e36c5b26f2",
     "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
     "canceledAt": 0,
-    "votingActivationTime": 0,
+    "votingActivationTime": 1797095807,
     "votingChainId": 43114,
     "votingMachineData": {
       "id": 556,
       "forVotes": "0",
       "againstVotes": "0",
-      "startTime": 0,
-      "endTime": 0,
+      "startTime": 1797096796,
+      "endTime": 1797355996,
       "votingClosedAndSentBlockNumber": 0,
       "votingClosedAndSentTimestamp": 0,
-      "l1BlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "l1BlockHash": "0x42cc8abc62de707ac0474d0ea0df7e50d2da8d1a73feccde311df4e36c5b26f2",
       "strategy": "0x6771B74568181f6042C9e5CFF98f62e7Ce40482e",
       "sentToGovernance": false,
-      "createdBlock": 0,
+      "createdBlock": 102943438,
       "votedInfo": {
         "support": false,
         "votingPower": "0"
@@ -465,10 +465,10 @@
         "0x4da27a545c0c5B758a6BA100e3a049001de870f5",
         "0xA700b4eB416Be35b2911fd5Dee80678ff64fF6C9"
       ],
-      "hasRequiredRoots": false
+      "hasRequiredRoots": true
     },
     "isFinished": false,
-    "lastUpdatedTimestamp": 1797088187,
+    "lastUpdatedTimestamp": 1797099165,
     "cancellationFee": 50000000000000000
   }
 }
