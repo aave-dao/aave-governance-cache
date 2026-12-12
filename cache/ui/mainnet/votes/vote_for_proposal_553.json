@@ -1,3 +1,14 @@
 {
-  "votes": []
+  "votes": [
+    {
+      "proposalId": 553,
+      "address": "0xB933AEe47C438f22DE0747D57fc239FE37878Dd1",
+      "support": true,
+      "votingPower": 53728.45510467,
+      "transactionHash": "0x80a8fc03be6e3a284f54f9cd555413e44b202cbac7805e6ce8b0ea44eb318618",
+      "blockNumber": 102934455,
+      "chainId": 43114,
+      "ensName": "wintermutegovernance.eth"
+    }
+  ]
 }
