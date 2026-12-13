@@ -2,6 +2,26 @@
   "votes": [
     {
       "proposalId": 556,
+      "address": "0x0485012B20Fd84102F75379755d4d6cf7642a6c6",
+      "support": true,
+      "votingPower": 10.017558590214163,
+      "transactionHash": "0x8c20a74b7108db39f0e54f0ba932e0043ab71943dd1c9bb09ab908dd9fea4613",
+      "blockNumber": 103018011,
+      "chainId": 43114,
+      "ensName": "kewell.eth"
+    },
+    {
+      "proposalId": 556,
+      "address": "0xE0E216283eef00895b6ABAa73848448596B85724",
+      "support": true,
+      "votingPower": 13.21621018694214,
+      "transactionHash": "0x61526e59ea5f92f7f5bbaea3ae040feef5c3f2a15c37148a7c20a6380de2b8cb",
+      "blockNumber": 103016686,
+      "chainId": 43114,
+      "ensName": "amankrisz.eth"
+    },
+    {
+      "proposalId": 556,
       "address": "0x3676E9b6A38c5526eddA4a89763Dd97b5813574d",
       "support": true,
       "votingPower": 25000.4864,
