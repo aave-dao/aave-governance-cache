@@ -1,3 +1,14 @@
 {
-  "votes": []
+  "votes": [
+    {
+      "proposalId": 554,
+      "address": "0xE59d1AeC03c1453f7E251985344B1e068A7dc9f7",
+      "support": true,
+      "votingPower": 11819.14008926,
+      "transactionHash": "0x55d86e5c6de895153d4760789b2ea608df92b9441ca251d441b47bb658b7d881",
+      "blockNumber": 102957413,
+      "chainId": 43114,
+      "ensName": null
+    }
+  ]
 }
