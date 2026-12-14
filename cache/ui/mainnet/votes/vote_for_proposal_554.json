@@ -2,6 +2,16 @@
   "votes": [
     {
       "proposalId": 554,
+      "address": "0xC0d6C3AB0794D3e4C9025aDD68c777Eb8cc8b802",
+      "support": true,
+      "votingPower": 20185.0000024284,
+      "transactionHash": "0xf80d9d8c531dfd9ea2ddeaf7e456eacbf204c9bbac10d2b58af854ea62333570",
+      "blockNumber": 103112614,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 554,
       "address": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
       "support": true,
       "votingPower": 91923.33030848,
