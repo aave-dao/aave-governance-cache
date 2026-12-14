@@ -2,6 +2,26 @@
   "votes": [
     {
       "proposalId": 558,
+      "address": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+      "support": true,
+      "votingPower": 91921.50677904,
+      "transactionHash": "0x98cb10ecfe6ba4e6bbd40e545f0c84cfd3297b348a54be8c4241285ba974660a",
+      "blockNumber": 103091478,
+      "chainId": 43114,
+      "ensName": "tokenlogic.eth"
+    },
+    {
+      "proposalId": 558,
+      "address": "0x462726579936BC84f32c190387A186e4460e9deF",
+      "support": true,
+      "votingPower": 3004.815833157568,
+      "transactionHash": "0xff3227620abb704f59be119cc1a3ff60cdc92ec6b392ffe7e7db714a0bef2f6d",
+      "blockNumber": 103089929,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 558,
       "address": "0xB933AEe47C438f22DE0747D57fc239FE37878Dd1",
       "support": true,
       "votingPower": 53728.45510467,
