@@ -2,6 +2,16 @@
   "votes": [
     {
       "proposalId": 557,
+      "address": "0x8b37a5Af68D315cf5A64097D96621F64b5502a22",
+      "support": true,
+      "votingPower": 76510.82945753,
+      "transactionHash": "0xcee4090f61b58089c390647fd8ae6ade0e481ed882a988664053d5eb8380710d",
+      "blockNumber": 103152696,
+      "chainId": 43114,
+      "ensName": "aretagov.eth"
+    },
+    {
+      "proposalId": 557,
       "address": "0xC0d6C3AB0794D3e4C9025aDD68c777Eb8cc8b802",
       "support": true,
       "votingPower": 20185.0000024284,
