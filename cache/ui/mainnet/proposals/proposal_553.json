@@ -3,9 +3,9 @@
     {
       "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1796987723,
-      "queuedAt": 0,
+      "queuedAt": 1797335711,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800011723,
@@ -28,9 +28,9 @@
     {
       "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1796987659,
-      "queuedAt": 0,
+      "queuedAt": 1797335927,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800011659,
@@ -53,9 +53,9 @@
     {
       "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1796987651,
-      "queuedAt": 0,
+      "queuedAt": 1797335783,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800011651,
@@ -78,9 +78,9 @@
     {
       "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1796987700,
-      "queuedAt": 0,
+      "queuedAt": 1797336429,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800011700,
@@ -103,9 +103,9 @@
     {
       "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1796987717,
-      "queuedAt": 0,
+      "queuedAt": 1797335885,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800011717,
@@ -128,9 +128,9 @@
     {
       "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1796987787,
-      "queuedAt": 0,
+      "queuedAt": 1797336819,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800011787,
@@ -153,9 +153,9 @@
     {
       "creator": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1796987830,
-      "queuedAt": 0,
+      "queuedAt": 1797335922,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800011830,
@@ -189,8 +189,8 @@
     "votingDuration": 259200,
     "creationTime": 1796988923,
     "accessLevel": 1,
-    "state": 2,
-    "queuingTime": 0,
+    "state": 4,
+    "queuingTime": 1797335699,
     "ipfsHash": "0x7912ebb7644bab64bd4bce005b9b728697c898c5409bcfa2ae1c1f6728c9d7f9",
     "initialPayloads": [
       {
@@ -236,15 +236,15 @@
     "votingChainId": 43114,
     "votingMachineData": {
       "id": 553,
-      "forVotes": "389522239097905873684416",
+      "forVotes": "389522240539376073684416",
       "againstVotes": "0",
       "startTime": 1797076447,
       "endTime": 1797335647,
-      "votingClosedAndSentBlockNumber": 0,
-      "votingClosedAndSentTimestamp": 0,
+      "votingClosedAndSentBlockNumber": 103173009,
+      "votingClosedAndSentTimestamp": 1797335677,
       "l1BlockHash": "0x33ccbb6a4b66fe3a6500f0d897bc6244aede46d71ddcd5e63ca4b8f45d9a59cc",
       "strategy": "0x6771B74568181f6042C9e5CFF98f62e7Ce40482e",
-      "sentToGovernance": false,
+      "sentToGovernance": true,
       "createdBlock": 102922726,
       "votedInfo": {
         "support": false,
@@ -258,7 +258,7 @@
       "hasRequiredRoots": true
     },
     "isFinished": false,
-    "lastUpdatedTimestamp": 1797326022,
+    "lastUpdatedTimestamp": 1797337049,
     "cancellationFee": 50000000000000000
   }
 }

@@ -2,6 +2,16 @@
   "votes": [
     {
       "proposalId": 552,
+      "address": "0xcB15649D7B7a1eb01fb1ACD14809de6cF82Aa1A0",
+      "support": true,
+      "votingPower": 0.0014414702,
+      "transactionHash": "0xae313a9612fcd2b91d7bb385d792e9e24ed8e9d47cd8e9ef9e74ad87e92050c8",
+      "blockNumber": 103168796,
+      "chainId": 43114,
+      "ensName": "hememix.eth"
+    },
+    {
+      "proposalId": 552,
       "address": "0x8b37a5Af68D315cf5A64097D96621F64b5502a22",
       "support": true,
       "votingPower": 76510.82945753,
