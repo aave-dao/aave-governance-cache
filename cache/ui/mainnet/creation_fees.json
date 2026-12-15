@@ -3378,16 +3378,16 @@
       },
       "557": {
         "proposalId": 557,
-        "proposalStatus": 1,
+        "proposalStatus": 2,
         "ipfsHash": "0xeeaf990395b19e2d52c018de2ffadab97819fc0d370ac82ba3bdd927abcf400c",
-        "status": 0,
+        "status": 1,
         "title": "Onboard USDG to Aave V3 Arbitrum"
       },
       "558": {
         "proposalId": 558,
-        "proposalStatus": 1,
+        "proposalStatus": 2,
         "ipfsHash": "0xbda6895509855bc78ec814b5a1d35f8c212272d7e0a2f1ed28456206a65ba439",
-        "status": 0,
+        "status": 1,
         "title": "Reserve Factor Updates Across Aave V3 and V2 Markets"
       }
     },
