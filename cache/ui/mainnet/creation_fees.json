@@ -3371,9 +3371,9 @@
       },
       "556": {
         "proposalId": 556,
-        "proposalStatus": 1,
+        "proposalStatus": 2,
         "ipfsHash": "0xb998d14ae2a7cfebe980706d99eaf7e8f2f14d7913d0c38f0f9b9895a85bc958",
-        "status": 0,
+        "status": 1,
         "title": "November 2026 Funding Update"
       },
       "557": {
@@ -3912,16 +3912,16 @@
       },
       "554": {
         "proposalId": 554,
-        "proposalStatus": 1,
+        "proposalStatus": 2,
         "ipfsHash": "0x8687b427e5627b73feaa324384c4a85248dbff88046b05c8d308b8c33209d065",
-        "status": 0,
+        "status": 1,
         "title": "Collateral Factor Update for Coinbase Tokenized Equities on Base"
       },
       "555": {
         "proposalId": 555,
-        "proposalStatus": 1,
+        "proposalStatus": 2,
         "ipfsHash": "0xbf2097d25cac501cbff873502aed9da0acdc5eddcfdd3947281c346130b84bce",
-        "status": 0,
+        "status": 1,
         "title": "Expand Coinbase Tokenized Equities on Base"
       }
     }
