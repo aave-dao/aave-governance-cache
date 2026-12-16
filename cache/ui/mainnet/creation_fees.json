@@ -3912,14 +3912,14 @@
       },
       "554": {
         "proposalId": 554,
-        "proposalStatus": 2,
+        "proposalStatus": 4,
         "ipfsHash": "0x8687b427e5627b73feaa324384c4a85248dbff88046b05c8d308b8c33209d065",
         "status": 1,
         "title": "Collateral Factor Update for Coinbase Tokenized Equities on Base"
       },
       "555": {
         "proposalId": 555,
-        "proposalStatus": 2,
+        "proposalStatus": 4,
         "ipfsHash": "0xbf2097d25cac501cbff873502aed9da0acdc5eddcfdd3947281c346130b84bce",
         "status": 1,
         "title": "Expand Coinbase Tokenized Equities on Base"
