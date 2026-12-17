@@ -152,10 +152,10 @@
     {
       "creator": "0x3765A685a401622C060E5D700D9ad89413363a91",
       "maximumAccessLevelRequired": 1,
-      "state": 2,
+      "state": 3,
       "createdAt": 1797011053,
       "queuedAt": 1797371297,
-      "executedAt": 0,
+      "executedAt": 1797457718,
       "cancelledAt": 0,
       "expirationTime": 1800035053,
       "delay": 86400,
@@ -401,8 +401,8 @@
       ],
       "hasRequiredRoots": true
     },
-    "isFinished": false,
-    "lastUpdatedTimestamp": 1797455343,
+    "isFinished": true,
+    "lastUpdatedTimestamp": 1797466936,
     "cancellationFee": 50000000000000000
   }
 }
