@@ -19799,5 +19799,30 @@
       }
     ],
     "isFinished": true
+  },
+  "559": {
+    "state": 1,
+    "accessLevel": 1,
+    "creationTime": 1797606407,
+    "votingDuration": 0,
+    "votingActivationTime": 0,
+    "queuingTime": 0,
+    "cancelTimestamp": 0,
+    "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+    "votingPortal": "0x9Ded9406f088C10621BE628EEFf40c1DF396c172",
+    "snapshotBlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "ipfsHash": "0xfa356980e99e9ca37e7890afdb0b08e1614c74cec210e2aefcc537dc1205d9b9",
+    "forVotes": "0",
+    "againstVotes": "0",
+    "cancellationFee": "50000000000000000",
+    "payloads": [
+      {
+        "chain": "9745",
+        "accessLevel": 1,
+        "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d",
+        "payloadId": 49
+      }
+    ],
+    "isFinished": false
   }
 }

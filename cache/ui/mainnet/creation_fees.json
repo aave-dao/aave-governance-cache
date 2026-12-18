@@ -3389,6 +3389,13 @@
         "ipfsHash": "0xbda6895509855bc78ec814b5a1d35f8c212272d7e0a2f1ed28456206a65ba439",
         "status": 1,
         "title": "Reserve Factor Updates Across Aave V3 and V2 Markets"
+      },
+      "559": {
+        "proposalId": 559,
+        "proposalStatus": 0,
+        "ipfsHash": "0xfa356980e99e9ca37e7890afdb0b08e1614c74cec210e2aefcc537dc1205d9b9",
+        "status": 0,
+        "title": "Onboard Pendle PT-sUSDe-28JAN2027 to Aave V3 Plasma"
       }
     },
     "0x66a28531E6f390A8CD44aB0C57a0F1aeb7E673FF": {
