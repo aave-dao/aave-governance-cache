@@ -19459,7 +19459,7 @@
     "ipfsHash": "0xe70f0c1c51df0e51b5a6a5340e5a2f88e24259c63d80381fac723b0ffa16da99",
     "forVotes": "389446466692266073684416",
     "againstVotes": "0",
-    "cancellationFee": "50000000000000000",
+    "cancellationFee": "0",
     "payloads": [
       {
         "chain": "1",
@@ -19490,7 +19490,7 @@
     "ipfsHash": "0x7912ebb7644bab64bd4bce005b9b728697c898c5409bcfa2ae1c1f6728c9d7f9",
     "forVotes": "389522240539376073684416",
     "againstVotes": "0",
-    "cancellationFee": "50000000000000000",
+    "cancellationFee": "0",
     "payloads": [
       {
         "chain": "1",
@@ -19551,7 +19551,7 @@
     "ipfsHash": "0x8687b427e5627b73feaa324384c4a85248dbff88046b05c8d308b8c33209d065",
     "forVotes": "389449296497175873684416",
     "againstVotes": "0",
-    "cancellationFee": "50000000000000000",
+    "cancellationFee": "0",
     "payloads": [
       {
         "chain": "8453",
@@ -19576,7 +19576,7 @@
     "ipfsHash": "0xbf2097d25cac501cbff873502aed9da0acdc5eddcfdd3947281c346130b84bce",
     "forVotes": "389581824550919380503093",
     "againstVotes": "0",
-    "cancellationFee": "50000000000000000",
+    "cancellationFee": "0",
     "payloads": [
       {
         "chain": "8453",
@@ -19821,6 +19821,61 @@
         "accessLevel": 1,
         "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d",
         "payloadId": 49
+      }
+    ],
+    "isFinished": false
+  },
+  "560": {
+    "state": 1,
+    "accessLevel": 1,
+    "creationTime": 1797613715,
+    "votingDuration": 0,
+    "votingActivationTime": 0,
+    "queuingTime": 0,
+    "cancelTimestamp": 0,
+    "creator": "0x66a28531E6f390A8CD44aB0C57a0F1aeb7E673FF",
+    "votingPortal": "0x9Ded9406f088C10621BE628EEFf40c1DF396c172",
+    "snapshotBlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "ipfsHash": "0xa3c4916d417597a6e5d2ffc3aaef350c493cc3c56072b90d67799cdc67b1ffbd",
+    "forVotes": "0",
+    "againstVotes": "0",
+    "cancellationFee": "50000000000000000",
+    "payloads": [
+      {
+        "chain": "534352",
+        "accessLevel": 1,
+        "payloadsController": "0x6b6B41c0f8C223715f712BE83ceC3c37bbfDC3fE",
+        "payloadId": 60
+      },
+      {
+        "chain": "1088",
+        "accessLevel": 1,
+        "payloadsController": "0x2233F8A66A728FBa6E1dC95570B25360D07D5524",
+        "payloadId": 51
+      },
+      {
+        "chain": "324",
+        "accessLevel": 1,
+        "payloadsController": "0x2E79349c3F5e4751E87b966812C9E65E805996F1",
+        "payloadId": 40
+      },
+      {
+        "chain": "1868",
+        "accessLevel": 1,
+        "payloadsController": "0x44D73D7C4b2f98F426Bf8B5e87628d9eE38ef0Cf",
+        "payloadId": 9
+      },
+      {
+        "chain": "146",
+        "accessLevel": 1,
+        "payloadsController": "0x0846C28Dd54DEA4Fd7Fb31bcc5EB81673D68c695",
+        "payloadId": 21
+      },
+      {
+        "chain": "1",
+        "accessLevel": 1,
+        "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5",
+        "payloadId": 519
       }
     ],
     "isFinished": false

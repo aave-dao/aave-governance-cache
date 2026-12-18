@@ -8774,6 +8774,38 @@
         "chainId": 9745,
         "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
       }
+    ],
+    "560": [
+      {
+        "id": 60,
+        "chainId": 534352,
+        "payloadsController": "0x6b6B41c0f8C223715f712BE83ceC3c37bbfDC3fE"
+      },
+      {
+        "id": 51,
+        "chainId": 1088,
+        "payloadsController": "0x2233F8A66A728FBa6E1dC95570B25360D07D5524"
+      },
+      {
+        "id": 40,
+        "chainId": 324,
+        "payloadsController": "0x2E79349c3F5e4751E87b966812C9E65E805996F1"
+      },
+      {
+        "id": 9,
+        "chainId": 1868,
+        "payloadsController": "0x44D73D7C4b2f98F426Bf8B5e87628d9eE38ef0Cf"
+      },
+      {
+        "id": 21,
+        "chainId": 146,
+        "payloadsController": "0x0846C28Dd54DEA4Fd7Fb31bcc5EB81673D68c695"
+      },
+      {
+        "id": 519,
+        "chainId": 1,
+        "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+      }
     ]
   }
 }

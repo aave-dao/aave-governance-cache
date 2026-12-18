@@ -3907,29 +3907,36 @@
         "proposalId": 552,
         "proposalStatus": 4,
         "ipfsHash": "0xe70f0c1c51df0e51b5a6a5340e5a2f88e24259c63d80381fac723b0ffa16da99",
-        "status": 1,
+        "status": 2,
         "title": "Onboard USAT to Aave V3 Core Instance and Aave V4 Core Hub on Ethereum"
       },
       "553": {
         "proposalId": 553,
         "proposalStatus": 4,
         "ipfsHash": "0x7912ebb7644bab64bd4bce005b9b728697c898c5409bcfa2ae1c1f6728c9d7f9",
-        "status": 1,
+        "status": 2,
         "title": "Whitelist DeFi Saver as Flash Borrowers on Aave V3"
       },
       "554": {
         "proposalId": 554,
         "proposalStatus": 4,
         "ipfsHash": "0x8687b427e5627b73feaa324384c4a85248dbff88046b05c8d308b8c33209d065",
-        "status": 1,
+        "status": 2,
         "title": "Collateral Factor Update for Coinbase Tokenized Equities on Base"
       },
       "555": {
         "proposalId": 555,
         "proposalStatus": 4,
         "ipfsHash": "0xbf2097d25cac501cbff873502aed9da0acdc5eddcfdd3947281c346130b84bce",
-        "status": 1,
+        "status": 2,
         "title": "Expand Coinbase Tokenized Equities on Base"
+      },
+      "560": {
+        "proposalId": 560,
+        "proposalStatus": 0,
+        "ipfsHash": "0xa3c4916d417597a6e5d2ffc3aaef350c493cc3c56072b90d67799cdc67b1ffbd",
+        "status": 0,
+        "title": "Wind-Down of Deprecated Aave V3 Markets"
       }
     }
   }
