@@ -25,5 +25,17 @@
       "chainId": 1,
       "hashLoading": false
     }
+  },
+  "559_2": {
+    "type": 2,
+    "title": "",
+    "timestamp": 1797692831,
+    "addresses": null,
+    "txInfo": {
+      "id": 559,
+      "hash": "0x835dc89342f029297b7b678e1720f256429be80fdbb5e110cbd23e7a8f1f5e87",
+      "chainId": 1,
+      "hashLoading": false
+    }
   }
 }

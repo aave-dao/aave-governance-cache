@@ -47,7 +47,7 @@
     "votingDuration": 259200,
     "creationTime": 1797606407,
     "accessLevel": 1,
-    "state": 1,
+    "state": 2,
     "queuingTime": 0,
     "ipfsHash": "0xfa356980e99e9ca37e7890afdb0b08e1614c74cec210e2aefcc537dc1205d9b9",
     "initialPayloads": [
@@ -57,10 +57,10 @@
         "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
       }
     ],
-    "snapshotBlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "snapshotBlockHash": "0xd949b6857ab0d747ae645bdce38331fe2f93b9f5ae2c2de373cc2dcf66b78b88",
     "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
     "canceledAt": 0,
-    "votingActivationTime": 0,
+    "votingActivationTime": 1797692831,
     "votingChainId": 43114,
     "votingMachineData": {
       "id": 559,
@@ -83,10 +83,10 @@
         "0x4da27a545c0c5B758a6BA100e3a049001de870f5",
         "0xA700b4eB416Be35b2911fd5Dee80678ff64fF6C9"
       ],
-      "hasRequiredRoots": false
+      "hasRequiredRoots": true
     },
     "isFinished": false,
-    "lastUpdatedTimestamp": 1797682269,
+    "lastUpdatedTimestamp": 1797692865,
     "cancellationFee": 50000000000000000
   }
 }
