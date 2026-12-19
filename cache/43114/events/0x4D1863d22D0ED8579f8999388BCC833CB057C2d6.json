@@ -169308,5 +169308,266 @@
     "logIndex": 5,
     "removed": false,
     "blockTimestamp": null
+  },
+  {
+    "eventName": "ProposalVoteStarted",
+    "args": {
+      "proposalId": "562",
+      "l1BlockHash": "0x5b3f5b25547a0afc36dbea0e8b2c4ffe380bd6571215dbdee535660a85e77de8",
+      "startTime": "1797705822",
+      "endTime": "1797965022"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x4a35ebd1b3d3106a86d022fa35dfeaefd17695e3c7cd99d39841db619106ade2",
+      "0x0000000000000000000000000000000000000000000000000000000000000232",
+      "0x5b3f5b25547a0afc36dbea0e8b2c4ffe380bd6571215dbdee535660a85e77de8"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000006b26d05e000000000000000000000000000000000000000000000000000000006b2ac4de",
+    "blockNumber": "103570659",
+    "transactionHash": "0x1b5c644dd7a4effe9f0294ad45d1572f49b1836aca2a226643b0081fd281bc4f",
+    "transactionIndex": 0,
+    "blockHash": "0x22b788b549d0e87264c63c9d43b19c7409601d1f3259828ce8ca3d16ed244d17",
+    "logIndex": 1,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "ProposalVoteConfigurationBridged",
+    "args": {
+      "proposalId": "562",
+      "blockHash": "0x5b3f5b25547a0afc36dbea0e8b2c4ffe380bd6571215dbdee535660a85e77de8",
+      "voteCreated": true,
+      "votingDuration": 259200
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0xb97f85602e54244368524a04b5db9a67dbbbfa909eace9334c79b7c0c1d255e5",
+      "0x0000000000000000000000000000000000000000000000000000000000000232",
+      "0x5b3f5b25547a0afc36dbea0e8b2c4ffe380bd6571215dbdee535660a85e77de8",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000000003f480",
+    "blockNumber": "103570659",
+    "transactionHash": "0x1b5c644dd7a4effe9f0294ad45d1572f49b1836aca2a226643b0081fd281bc4f",
+    "transactionIndex": 0,
+    "blockHash": "0x22b788b549d0e87264c63c9d43b19c7409601d1f3259828ce8ca3d16ed244d17",
+    "logIndex": 2,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "ProposalVoteStarted",
+    "args": {
+      "proposalId": "563",
+      "l1BlockHash": "0x9e946f52b351d66d3d9e6b8f81b60204750a565205145006eedcb6b113ea4c23",
+      "startTime": "1797705822",
+      "endTime": "1797965022"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x4a35ebd1b3d3106a86d022fa35dfeaefd17695e3c7cd99d39841db619106ade2",
+      "0x0000000000000000000000000000000000000000000000000000000000000233",
+      "0x9e946f52b351d66d3d9e6b8f81b60204750a565205145006eedcb6b113ea4c23"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000006b26d05e000000000000000000000000000000000000000000000000000000006b2ac4de",
+    "blockNumber": "103570659",
+    "transactionHash": "0xa51ab8c67307b6b2bb7d06f9d48528adbc70d62d569fcddc312ae210c6fec4df",
+    "transactionIndex": 1,
+    "blockHash": "0x22b788b549d0e87264c63c9d43b19c7409601d1f3259828ce8ca3d16ed244d17",
+    "logIndex": 8,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "ProposalVoteConfigurationBridged",
+    "args": {
+      "proposalId": "563",
+      "blockHash": "0x9e946f52b351d66d3d9e6b8f81b60204750a565205145006eedcb6b113ea4c23",
+      "voteCreated": true,
+      "votingDuration": 259200
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0xb97f85602e54244368524a04b5db9a67dbbbfa909eace9334c79b7c0c1d255e5",
+      "0x0000000000000000000000000000000000000000000000000000000000000233",
+      "0x9e946f52b351d66d3d9e6b8f81b60204750a565205145006eedcb6b113ea4c23",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000000003f480",
+    "blockNumber": "103570659",
+    "transactionHash": "0xa51ab8c67307b6b2bb7d06f9d48528adbc70d62d569fcddc312ae210c6fec4df",
+    "transactionIndex": 1,
+    "blockHash": "0x22b788b549d0e87264c63c9d43b19c7409601d1f3259828ce8ca3d16ed244d17",
+    "logIndex": 9,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "ProposalVoteStarted",
+    "args": {
+      "proposalId": "561",
+      "l1BlockHash": "0x260d937a21049c5b8ba6bb94ec3c820f18cf185dd4cca6f660bd53cddea707cb",
+      "startTime": "1797705835",
+      "endTime": "1797965035"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x4a35ebd1b3d3106a86d022fa35dfeaefd17695e3c7cd99d39841db619106ade2",
+      "0x0000000000000000000000000000000000000000000000000000000000000231",
+      "0x260d937a21049c5b8ba6bb94ec3c820f18cf185dd4cca6f660bd53cddea707cb"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000006b26d06b000000000000000000000000000000000000000000000000000000006b2ac4eb",
+    "blockNumber": "103570669",
+    "transactionHash": "0xf8860aae597480da10b922af1210e82c62a70518e05a6665bb8d2c675f0333fa",
+    "transactionIndex": 0,
+    "blockHash": "0x86066589ae1339b85aaae48f08f255f33577094ab1b3355de643d9c1beab0506",
+    "logIndex": 1,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "ProposalVoteConfigurationBridged",
+    "args": {
+      "proposalId": "561",
+      "blockHash": "0x260d937a21049c5b8ba6bb94ec3c820f18cf185dd4cca6f660bd53cddea707cb",
+      "voteCreated": true,
+      "votingDuration": 259200
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0xb97f85602e54244368524a04b5db9a67dbbbfa909eace9334c79b7c0c1d255e5",
+      "0x0000000000000000000000000000000000000000000000000000000000000231",
+      "0x260d937a21049c5b8ba6bb94ec3c820f18cf185dd4cca6f660bd53cddea707cb",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000000003f480",
+    "blockNumber": "103570669",
+    "transactionHash": "0xf8860aae597480da10b922af1210e82c62a70518e05a6665bb8d2c675f0333fa",
+    "transactionIndex": 0,
+    "blockHash": "0x86066589ae1339b85aaae48f08f255f33577094ab1b3355de643d9c1beab0506",
+    "logIndex": 2,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "VoteEmitted",
+    "args": {
+      "proposalId": "559",
+      "voter": "0x462726579936BC84f32c190387A186e4460e9deF",
+      "support": true,
+      "votingPower": "3014275790932127071636"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x0c611e7b6ae0de26f4772260e1bbdb5f58cbb7c275fe2de14671968d29add8d6",
+      "0x000000000000000000000000000000000000000000000000000000000000022f",
+      "0x000000000000000000000000462726579936bc84f32c190387a186e4460e9def",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000a3677ad589010d3d94",
+    "blockNumber": "103571439",
+    "transactionHash": "0x3fd5e35515f522bac6e2b201ee50d8232658ce786cc195334dc495076c6d775d",
+    "transactionIndex": 0,
+    "blockHash": "0x0ec930ce1782b3e9b03d544256da1b39d464346d442beffcc6aa7d2d4d696689",
+    "logIndex": 0,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "VoteEmitted",
+    "args": {
+      "proposalId": "560",
+      "voter": "0x462726579936BC84f32c190387A186e4460e9deF",
+      "support": true,
+      "votingPower": "3014275790932127071636"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x0c611e7b6ae0de26f4772260e1bbdb5f58cbb7c275fe2de14671968d29add8d6",
+      "0x0000000000000000000000000000000000000000000000000000000000000230",
+      "0x000000000000000000000000462726579936bc84f32c190387a186e4460e9def",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000a3677ad589010d3d94",
+    "blockNumber": "103571488",
+    "transactionHash": "0xc981620ebf77ef075cd6dd23365107fead108de8d0526bb25413717c198f54ca",
+    "transactionIndex": 1,
+    "blockHash": "0x7c81e92d1687d211ebd85111d6485fd7fdeda5276a358ac9a456b3dc3520845b",
+    "logIndex": 4,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "VoteEmitted",
+    "args": {
+      "proposalId": "561",
+      "voter": "0x462726579936BC84f32c190387A186e4460e9deF",
+      "support": true,
+      "votingPower": "3014275790932127071636"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x0c611e7b6ae0de26f4772260e1bbdb5f58cbb7c275fe2de14671968d29add8d6",
+      "0x0000000000000000000000000000000000000000000000000000000000000231",
+      "0x000000000000000000000000462726579936bc84f32c190387a186e4460e9def",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000a3677ad589010d3d94",
+    "blockNumber": "103571527",
+    "transactionHash": "0x189e7c2d4bc4c47e6d718a634982e748cb73578dfd27653c64b41971300af390",
+    "transactionIndex": 1,
+    "blockHash": "0x9f71a6e0802de609de6d1417118c18762b8924969c1ea9d8d744eaeb303b4dad",
+    "logIndex": 1,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "VoteEmitted",
+    "args": {
+      "proposalId": "562",
+      "voter": "0x462726579936BC84f32c190387A186e4460e9deF",
+      "support": true,
+      "votingPower": "3014275790932127071636"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x0c611e7b6ae0de26f4772260e1bbdb5f58cbb7c275fe2de14671968d29add8d6",
+      "0x0000000000000000000000000000000000000000000000000000000000000232",
+      "0x000000000000000000000000462726579936bc84f32c190387a186e4460e9def",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000a3677ad589010d3d94",
+    "blockNumber": "103571624",
+    "transactionHash": "0x5f9f48f72402debad1794896f3485365587892a68fc368e47af99182c4d22a54",
+    "transactionIndex": 0,
+    "blockHash": "0x2a1c23aca1d798a0573443740756eb4487d7411e27b8cbdf4b949c5e4b7905d7",
+    "logIndex": 0,
+    "removed": false,
+    "blockTimestamp": null
+  },
+  {
+    "eventName": "VoteEmitted",
+    "args": {
+      "proposalId": "563",
+      "voter": "0x462726579936BC84f32c190387A186e4460e9deF",
+      "support": true,
+      "votingPower": "3014275790932127071636"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x0c611e7b6ae0de26f4772260e1bbdb5f58cbb7c275fe2de14671968d29add8d6",
+      "0x0000000000000000000000000000000000000000000000000000000000000233",
+      "0x000000000000000000000000462726579936bc84f32c190387a186e4460e9def",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000a3677ad589010d3d94",
+    "blockNumber": "103571666",
+    "transactionHash": "0x761aa1a50928a6f81b17b64bd57a08ddc5c11aaf6e27422961c31c4a71bfa7b0",
+    "transactionIndex": 0,
+    "blockHash": "0xfed807c1ba89fbe0372172df0bfdde0d63eb14baf160b0ab4cb67c5bc467bfd7",
+    "logIndex": 0,
+    "removed": false,
+    "blockTimestamp": null
   }
 ]
