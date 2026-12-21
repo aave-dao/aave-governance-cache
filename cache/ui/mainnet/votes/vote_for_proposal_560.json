@@ -2,6 +2,36 @@
   "votes": [
     {
       "proposalId": 560,
+      "address": "0xB933AEe47C438f22DE0747D57fc239FE37878Dd1",
+      "support": true,
+      "votingPower": 50622.53807396,
+      "transactionHash": "0x74ec31f2b5c443a6dc8f85f626069cfb78beae13763b9a00b0b73cbd479cfc4f",
+      "blockNumber": 103708627,
+      "chainId": 43114,
+      "ensName": "wintermutegovernance.eth"
+    },
+    {
+      "proposalId": 560,
+      "address": "0x3320756d61303284B8012A660Ee185C58EDd3BB7",
+      "support": true,
+      "votingPower": 107243.98459054,
+      "transactionHash": "0x877511e89f0414ae5a028ac429f8dd3f2f99cc40b5c5693a8b029575438c593a",
+      "blockNumber": 103708206,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 560,
+      "address": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
+      "support": true,
+      "votingPower": 91822.24993819,
+      "transactionHash": "0x3b14c332c51d805149797958071ae9707f64a78f3798a372de84d9c02a771712",
+      "blockNumber": 103701251,
+      "chainId": 43114,
+      "ensName": "tokenlogic.eth"
+    },
+    {
+      "proposalId": 560,
       "address": "0x8b37a5Af68D315cf5A64097D96621F64b5502a22",
       "support": true,
       "votingPower": 76510.82945753,
