@@ -170936,5 +170936,29 @@
     "logIndex": 1,
     "removed": false,
     "blockTimestamp": null
+  },
+  {
+    "eventName": "VoteEmitted",
+    "args": {
+      "proposalId": "564",
+      "voter": "0x462726579936BC84f32c190387A186e4460e9deF",
+      "support": true,
+      "votingPower": "3014275790932127071636"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x0c611e7b6ae0de26f4772260e1bbdb5f58cbb7c275fe2de14671968d29add8d6",
+      "0x0000000000000000000000000000000000000000000000000000000000000234",
+      "0x000000000000000000000000462726579936bc84f32c190387a186e4460e9def",
+      "0x0000000000000000000000000000000000000000000000000000000000000001"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000a3677ad589010d3d94",
+    "blockNumber": "103741978",
+    "transactionHash": "0x7e23fb39a1b3326c0b40e0dc707d6cdaa59a0c57c786789c000b44b54d3952b9",
+    "transactionIndex": 0,
+    "blockHash": "0x506b5b0905e8c5386ee1442054e03d593cf3c1696652179c8118bd694de3bcfe",
+    "logIndex": 0,
+    "removed": false,
+    "blockTimestamp": null
   }
 ]
