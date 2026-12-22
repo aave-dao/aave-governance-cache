@@ -1510,9 +1510,9 @@
   "60": {
     "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
     "maximumAccessLevelRequired": 1,
-    "state": 1,
+    "state": 2,
     "createdAt": 1797608046,
-    "queuedAt": 0,
+    "queuedAt": 1797961563,
     "executedAt": 0,
     "cancelledAt": 0,
     "expirationTime": 1800632046,
@@ -1529,6 +1529,31 @@
       }
     ],
     "id": 60,
+    "chainId": 534352,
+    "payloadsController": "0x6b6B41c0f8C223715f712BE83ceC3c37bbfDC3fE"
+  },
+  "61": {
+    "creator": "0x3765A685a401622C060E5D700D9ad89413363a91",
+    "maximumAccessLevelRequired": 1,
+    "state": 1,
+    "createdAt": 1797961855,
+    "queuedAt": 0,
+    "executedAt": 0,
+    "cancelledAt": 0,
+    "expirationTime": 1800985855,
+    "delay": 86400,
+    "gracePeriod": 604800,
+    "actions": [
+      {
+        "target": "0xa58Cfec8e6a36F9d12548f4007ae8c4525E14f09",
+        "withDelegateCall": true,
+        "accessLevel": 1,
+        "value": "0",
+        "signature": "execute()",
+        "callData": "0x"
+      }
+    ],
+    "id": 61,
     "chainId": 534352,
     "payloadsController": "0x6b6B41c0f8C223715f712BE83ceC3c37bbfDC3fE"
   }

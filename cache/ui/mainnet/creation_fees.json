@@ -3392,9 +3392,9 @@
       },
       "559": {
         "proposalId": 559,
-        "proposalStatus": 1,
+        "proposalStatus": 2,
         "ipfsHash": "0xfa356980e99e9ca37e7890afdb0b08e1614c74cec210e2aefcc537dc1205d9b9",
-        "status": 0,
+        "status": 1,
         "title": "Onboard Pendle PT-sUSDe-28JAN2027 to Aave V3 Plasma"
       }
     },
@@ -3933,9 +3933,9 @@
       },
       "560": {
         "proposalId": 560,
-        "proposalStatus": 1,
+        "proposalStatus": 2,
         "ipfsHash": "0xa3c4916d417597a6e5d2ffc3aaef350c493cc3c56072b90d67799cdc67b1ffbd",
-        "status": 0,
+        "status": 1,
         "title": "Wind-Down of Deprecated Aave V3 Markets"
       },
       "561": {

@@ -3,9 +3,9 @@
     {
       "creator": "0x0000087348027Bb9826303C9519781e1AfFA7994",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1797599557,
-      "queuedAt": 0,
+      "queuedAt": 1797954270,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800623557,
@@ -47,8 +47,8 @@
     "votingDuration": 259200,
     "creationTime": 1797606407,
     "accessLevel": 1,
-    "state": 2,
-    "queuingTime": 0,
+    "state": 4,
+    "queuingTime": 1797953159,
     "ipfsHash": "0xfa356980e99e9ca37e7890afdb0b08e1614c74cec210e2aefcc537dc1205d9b9",
     "initialPayloads": [
       {
@@ -68,11 +68,11 @@
       "againstVotes": "0",
       "startTime": 1797693917,
       "endTime": 1797953117,
-      "votingClosedAndSentBlockNumber": 0,
-      "votingClosedAndSentTimestamp": 0,
+      "votingClosedAndSentBlockNumber": 103809387,
+      "votingClosedAndSentTimestamp": 1797953137,
       "l1BlockHash": "0xd949b6857ab0d747ae645bdce38331fe2f93b9f5ae2c2de373cc2dcf66b78b88",
       "strategy": "0x6771B74568181f6042C9e5CFF98f62e7Ce40482e",
-      "sentToGovernance": false,
+      "sentToGovernance": true,
       "createdBlock": 103558160,
       "votedInfo": {
         "support": false,
@@ -86,7 +86,7 @@
       "hasRequiredRoots": true
     },
     "isFinished": false,
-    "lastUpdatedTimestamp": 1797952165,
+    "lastUpdatedTimestamp": 1797963041,
     "cancellationFee": 50000000000000000
   }
 }

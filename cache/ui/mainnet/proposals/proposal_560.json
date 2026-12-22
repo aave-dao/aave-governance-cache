@@ -3,9 +3,9 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1797608046,
-      "queuedAt": 0,
+      "queuedAt": 1797961563,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800632046,
@@ -28,9 +28,9 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1797608415,
-      "queuedAt": 0,
+      "queuedAt": 1797960503,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800632415,
@@ -53,9 +53,9 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1797609137,
-      "queuedAt": 0,
+      "queuedAt": 1797961579,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800633137,
@@ -78,9 +78,9 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1797608253,
-      "queuedAt": 0,
+      "queuedAt": 1797960579,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800632253,
@@ -103,9 +103,9 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1797608817,
-      "queuedAt": 0,
+      "queuedAt": 1797961564,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800632817,
@@ -128,9 +128,9 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 1,
+      "state": 2,
       "createdAt": 1797608699,
-      "queuedAt": 0,
+      "queuedAt": 1797960503,
       "executedAt": 0,
       "cancelledAt": 0,
       "expirationTime": 1800632699,
@@ -164,8 +164,8 @@
     "votingDuration": 259200,
     "creationTime": 1797613715,
     "accessLevel": 1,
-    "state": 2,
-    "queuingTime": 0,
+    "state": 4,
+    "queuingTime": 1797960479,
     "ipfsHash": "0xa3c4916d417597a6e5d2ffc3aaef350c493cc3c56072b90d67799cdc67b1ffbd",
     "initialPayloads": [
       {
@@ -210,11 +210,11 @@
       "againstVotes": "0",
       "startTime": 1797701213,
       "endTime": 1797960413,
-      "votingClosedAndSentBlockNumber": 0,
-      "votingClosedAndSentTimestamp": 0,
+      "votingClosedAndSentBlockNumber": 103817535,
+      "votingClosedAndSentTimestamp": 1797960424,
       "l1BlockHash": "0x1f9226ac4268725a792835d8fb361d36729fa5023ef629f21849a3ee46da26f5",
       "strategy": "0x6771B74568181f6042C9e5CFF98f62e7Ce40482e",
-      "sentToGovernance": false,
+      "sentToGovernance": true,
       "createdBlock": 103565863,
       "votedInfo": {
         "support": false,
@@ -228,7 +228,7 @@
       "hasRequiredRoots": true
     },
     "isFinished": false,
-    "lastUpdatedTimestamp": 1797952165,
+    "lastUpdatedTimestamp": 1797963041,
     "cancellationFee": 50000000000000000
   }
 }

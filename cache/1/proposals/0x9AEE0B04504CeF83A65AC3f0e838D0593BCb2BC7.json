@@ -19801,18 +19801,18 @@
     "isFinished": true
   },
   "559": {
-    "state": 2,
+    "state": 4,
     "accessLevel": 1,
     "creationTime": 1797606407,
     "votingDuration": 259200,
     "votingActivationTime": 1797692831,
-    "queuingTime": 0,
+    "queuingTime": 1797953159,
     "cancelTimestamp": 0,
     "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
     "votingPortal": "0x9Ded9406f088C10621BE628EEFf40c1DF396c172",
     "snapshotBlockHash": "0xd949b6857ab0d747ae645bdce38331fe2f93b9f5ae2c2de373cc2dcf66b78b88",
     "ipfsHash": "0xfa356980e99e9ca37e7890afdb0b08e1614c74cec210e2aefcc537dc1205d9b9",
-    "forVotes": "0",
+    "forVotes": "386253388839230433109727",
     "againstVotes": "0",
     "cancellationFee": "50000000000000000",
     "payloads": [
@@ -19826,18 +19826,18 @@
     "isFinished": false
   },
   "560": {
-    "state": 2,
+    "state": 4,
     "accessLevel": 1,
     "creationTime": 1797613715,
     "votingDuration": 259200,
     "votingActivationTime": 1797700151,
-    "queuingTime": 0,
+    "queuingTime": 1797960479,
     "cancelTimestamp": 0,
     "creator": "0x66a28531E6f390A8CD44aB0C57a0F1aeb7E673FF",
     "votingPortal": "0x9Ded9406f088C10621BE628EEFf40c1DF396c172",
     "snapshotBlockHash": "0x1f9226ac4268725a792835d8fb361d36729fa5023ef629f21849a3ee46da26f5",
     "ipfsHash": "0xa3c4916d417597a6e5d2ffc3aaef350c493cc3c56072b90d67799cdc67b1ffbd",
-    "forVotes": "0",
+    "forVotes": "386251759053950433109727",
     "againstVotes": "0",
     "cancellationFee": "50000000000000000",
     "payloads": [
