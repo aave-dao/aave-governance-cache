@@ -57,7 +57,7 @@
     "votingChainId": 43114,
     "votingMachineData": {
       "id": 561,
-      "forVotes": "315440777336882033109727",
+      "forVotes": "386248315413270433109727",
       "againstVotes": "10638600068410000000000",
       "startTime": 1797705835,
       "endTime": 1797965035,
@@ -79,7 +79,7 @@
       "hasRequiredRoots": true
     },
     "isFinished": false,
-    "lastUpdatedTimestamp": 1797930649,
+    "lastUpdatedTimestamp": 1797941548,
     "cancellationFee": 50000000000000000
   }
 }
