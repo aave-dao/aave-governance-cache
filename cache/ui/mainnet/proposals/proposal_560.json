@@ -3,10 +3,10 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 2,
+      "state": 3,
       "createdAt": 1797608046,
       "queuedAt": 1797961563,
-      "executedAt": 0,
+      "executedAt": 1798047998,
       "cancelledAt": 0,
       "expirationTime": 1800632046,
       "delay": 86400,
@@ -28,10 +28,10 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 2,
+      "state": 3,
       "createdAt": 1797608415,
       "queuedAt": 1797960503,
-      "executedAt": 0,
+      "executedAt": 1798046905,
       "cancelledAt": 0,
       "expirationTime": 1800632415,
       "delay": 86400,
@@ -78,10 +78,10 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 2,
+      "state": 3,
       "createdAt": 1797608253,
       "queuedAt": 1797960579,
-      "executedAt": 0,
+      "executedAt": 1798046981,
       "cancelledAt": 0,
       "expirationTime": 1800632253,
       "delay": 86400,
@@ -103,10 +103,10 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 2,
+      "state": 3,
       "createdAt": 1797608817,
       "queuedAt": 1797961564,
-      "executedAt": 0,
+      "executedAt": 1798048004,
       "cancelledAt": 0,
       "expirationTime": 1800632817,
       "delay": 86400,
@@ -128,10 +128,10 @@
     {
       "creator": "0x430C5b2dAAD87227F15412ab15F04c7371808f71",
       "maximumAccessLevelRequired": 1,
-      "state": 2,
+      "state": 3,
       "createdAt": 1797608699,
       "queuedAt": 1797960503,
-      "executedAt": 0,
+      "executedAt": 1798046951,
       "cancelledAt": 0,
       "expirationTime": 1800632699,
       "delay": 86400,
@@ -228,7 +228,7 @@
       "hasRequiredRoots": true
     },
     "isFinished": false,
-    "lastUpdatedTimestamp": 1798038526,
+    "lastUpdatedTimestamp": 1798049435,
     "cancellationFee": 50000000000000000
   }
 }
