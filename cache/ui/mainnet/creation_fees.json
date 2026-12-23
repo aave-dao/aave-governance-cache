@@ -3399,7 +3399,7 @@
       },
       "565": {
         "proposalId": 565,
-        "proposalStatus": 0,
+        "proposalStatus": 1,
         "ipfsHash": "0x53184eb34de47c8b78f60b8d8d6de412bf0d7e5053c034604409339dadd0fdb2",
         "status": 0,
         "title": "Closing the WETH Deficit on Aave V3 Ethereum Core"
@@ -3940,28 +3940,28 @@
       },
       "560": {
         "proposalId": 560,
-        "proposalStatus": 2,
+        "proposalStatus": 4,
         "ipfsHash": "0xa3c4916d417597a6e5d2ffc3aaef350c493cc3c56072b90d67799cdc67b1ffbd",
         "status": 1,
         "title": "Wind-Down of Deprecated Aave V3 Markets"
       },
       "561": {
         "proposalId": 561,
-        "proposalStatus": 2,
+        "proposalStatus": 4,
         "ipfsHash": "0x4b8010e36c110270cda475cd85450c6ac81869c8589fc920cbce447c046f3966",
         "status": 1,
         "title": "Aave Codebase Licence Records Alignment"
       },
       "562": {
         "proposalId": 562,
-        "proposalStatus": 2,
+        "proposalStatus": 4,
         "ipfsHash": "0x77a8de8fb0b78c054d11f4a5202f49611604ea829074ba773d0d209893c299bc",
         "status": 1,
         "title": "Certora <> Aave Security Partnership 2026-2027"
       },
       "563": {
         "proposalId": 563,
-        "proposalStatus": 2,
+        "proposalStatus": 4,
         "ipfsHash": "0xd7cecf4a60aafdc413279e8df5894bf789b29e4c15b6f5f4116de07383790a3a",
         "status": 1,
         "title": "Caps Rate Limiter Activation on Aave V3 Ethereum Core"

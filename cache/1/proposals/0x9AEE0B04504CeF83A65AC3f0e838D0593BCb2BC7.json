@@ -19878,7 +19878,7 @@
         "payloadId": 519
       }
     ],
-    "isFinished": false
+    "isFinished": true
   },
   "561": {
     "state": 4,
@@ -19903,7 +19903,7 @@
         "payloadId": 520
       }
     ],
-    "isFinished": false
+    "isFinished": true
   },
   "562": {
     "state": 4,
@@ -19928,7 +19928,7 @@
         "payloadId": 521
       }
     ],
-    "isFinished": false
+    "isFinished": true
   },
   "563": {
     "state": 4,
@@ -19953,7 +19953,7 @@
         "payloadId": 522
       }
     ],
-    "isFinished": false
+    "isFinished": true
   },
   "564": {
     "state": 4,
@@ -19981,16 +19981,16 @@
     "isFinished": false
   },
   "565": {
-    "state": 1,
+    "state": 2,
     "accessLevel": 1,
     "creationTime": 1797965279,
-    "votingDuration": 0,
-    "votingActivationTime": 0,
+    "votingDuration": 259200,
+    "votingActivationTime": 1798051727,
     "queuingTime": 0,
     "cancelTimestamp": 0,
     "creator": "0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1",
     "votingPortal": "0x9Ded9406f088C10621BE628EEFf40c1DF396c172",
-    "snapshotBlockHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "snapshotBlockHash": "0x83aa860f9ee3bfad361d40f9ccdc5d709fa65511947f6ecdad7eb552430857b6",
     "ipfsHash": "0x53184eb34de47c8b78f60b8d8d6de412bf0d7e5053c034604409339dadd0fdb2",
     "forVotes": "0",
     "againstVotes": "0",

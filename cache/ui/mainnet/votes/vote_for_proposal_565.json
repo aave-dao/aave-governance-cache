@@ -1,3 +1,24 @@
 {
-  "votes": []
+  "votes": [
+    {
+      "proposalId": 565,
+      "address": "0x462726579936BC84f32c190387A186e4460e9deF",
+      "support": false,
+      "votingPower": 3014.275790932127,
+      "transactionHash": "0xfacb13185a992551b9137e52688982b59dbbe590764f54b992f007181d5ee9ff",
+      "blockNumber": 103918890,
+      "chainId": 43114,
+      "ensName": null
+    },
+    {
+      "proposalId": 565,
+      "address": "0xE59d1AeC03c1453f7E251985344B1e068A7dc9f7",
+      "support": true,
+      "votingPower": 11819.14008926,
+      "transactionHash": "0x32fc89fad83e67adc6bb0f8e23ef85899d67359f38672d55059ec5c1f544d536",
+      "blockNumber": 103914029,
+      "chainId": 43114,
+      "ensName": null
+    }
+  ]
 }
