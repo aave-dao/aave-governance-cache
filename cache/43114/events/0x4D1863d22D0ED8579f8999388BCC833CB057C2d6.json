@@ -171613,5 +171613,26 @@
     "logIndex": 0,
     "removed": false,
     "blockTimestamp": null
+  },
+  {
+    "eventName": "ProposalResultsSent",
+    "args": {
+      "proposalId": "565",
+      "forVotes": "383239062926838306038091",
+      "againstVotes": "3181442663207420072783"
+    },
+    "address": "0x4d1863d22d0ed8579f8999388bcc833cb057c2d6",
+    "topics": [
+      "0x57595374ff15e29915354c26ba858db8ad6934a534ba31596cd613581aa3b99c",
+      "0x0000000000000000000000000000000000000000000000000000000000000235"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000051276e651c619bcde14b0000000000000000000000000000000000000000000000ac7762de2e76fc934f",
+    "blockNumber": "104161486",
+    "transactionHash": "0x974d613bf86b2d30c88095fafaf9e4a32736232629b652c1b8ea4fe1bf7d519d",
+    "transactionIndex": 7,
+    "blockHash": "0xd473b5b1950389409e759edbc2cdb80c4fb6b0104860467cb95f1ad29feb84df",
+    "logIndex": 26,
+    "removed": false,
+    "blockTimestamp": null
   }
 ]

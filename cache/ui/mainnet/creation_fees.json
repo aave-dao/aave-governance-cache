@@ -3399,9 +3399,9 @@
       },
       "565": {
         "proposalId": 565,
-        "proposalStatus": 1,
+        "proposalStatus": 2,
         "ipfsHash": "0x53184eb34de47c8b78f60b8d8d6de412bf0d7e5053c034604409339dadd0fdb2",
-        "status": 0,
+        "status": 1,
         "title": "Closing the WETH Deficit on Aave V3 Ethereum Core"
       }
     },
