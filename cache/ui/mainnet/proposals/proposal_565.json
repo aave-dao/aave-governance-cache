@@ -57,7 +57,7 @@
     "votingMachineData": {
       "id": 565,
       "forVotes": "383239062926838306038091",
-      "againstVotes": "3014275790932127071636",
+      "againstVotes": "3181442663207420072783",
       "startTime": 1798052572,
       "endTime": 1798311772,
       "votingClosedAndSentBlockNumber": 0,
@@ -78,7 +78,7 @@
       "hasRequiredRoots": true
     },
     "isFinished": false,
-    "lastUpdatedTimestamp": 1798297652,
+    "lastUpdatedTimestamp": 1798308595,
     "cancellationFee": 50000000000000000
   }
 }
