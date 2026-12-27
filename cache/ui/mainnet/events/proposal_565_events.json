@@ -120,5 +120,17 @@
       "chainId": 1,
       "hashLoading": false
     }
+  },
+  "565_10_525_1": {
+    "type": 10,
+    "title": "",
+    "timestamp": 1798398311,
+    "addresses": null,
+    "txInfo": {
+      "id": 525,
+      "hash": "0xfd589cd8726913ff7e597c2b3b7bdf5803b9cad4d8996650272bbc0a7002a28c",
+      "chainId": 1,
+      "hashLoading": false
+    }
   }
 }
